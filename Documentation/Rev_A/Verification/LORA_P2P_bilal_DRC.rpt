@@ -1,0 +1,185 @@
+** Drc report for LORA_P2P_bilal.kicad_pcb **
+** Created on 2026-12-20T17:11:24 **
+** Report includes: Errors, Warnings **
+
+** Found 30 DRC violations **
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(155.6900 mm, 95.3800 mm): Track [<no net>] on L2 (Bottom), length 0.1980 mm
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(117.8000 mm, 127.1000 mm): Segment on Edge.Cuts
+    @(117.5500 mm, 102.1000 mm): Reference field of SW1
+[solder_mask_bridge]: L’ouverture du masque de soudure de dessus relie des éléments de différents nets
+    Rule: configuration largeur min masque de soudure; warning
+    @(173.7600 mm, 69.6150 mm): Rectangle of J4 on F.Mask
+    @(174.7000 mm, 76.0500 mm): Track [/SCHEMA_PRINCIPAL/RFM96/RF_ANT] on L1 (Top), length 5.7350 mm
+[solder_mask_bridge]: L’ouverture du masque de soudure de dessus relie des éléments de différents nets
+    Rule: configuration largeur min masque de soudure; warning
+    @(173.7600 mm, 69.6150 mm): Rectangle of J4 on F.Mask
+    @(174.7000 mm, 76.0500 mm): Track [/SCHEMA_PRINCIPAL/RFM96/RF_ANT] on L1 (Top), length 5.7350 mm
+[solder_mask_bridge]: L’ouverture du masque de soudure de dessus relie des éléments de différents nets
+    Rule: configuration largeur min masque de soudure; warning
+    @(173.7600 mm, 69.6150 mm): Rectangle of J4 on F.Mask
+    @(174.7000 mm, 70.1500 mm): Pad 1 [/SCHEMA_PRINCIPAL/RFM96/RF_ANT] of J4 on L1 (Top)
+[solder_mask_bridge]: L’ouverture du masque de soudure de dessus relie des éléments de différents nets
+    Rule: configuration largeur min masque de soudure; warning
+    @(173.7600 mm, 69.6150 mm): Rectangle of J4 on F.Mask
+    @(174.7000 mm, 76.0500 mm): Track [/SCHEMA_PRINCIPAL/RFM96/RF_ANT] on L1 (Top), length 5.7350 mm
+[solder_mask_bridge]: L’ouverture du masque de soudure de dessus relie des éléments de différents nets
+    Rule: configuration largeur min masque de soudure; warning
+    @(173.7600 mm, 69.6150 mm): Rectangle of J4 on F.Mask
+    @(174.7000 mm, 70.1500 mm): Pad 1 [/SCHEMA_PRINCIPAL/RFM96/RF_ANT] of J4 on L1 (Top)
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(167.6000 mm, 74.8800 mm): Reference field of C15
+    @(166.7000 mm, 76.0500 mm): Pad 13 [+3V3] of U4 on L1 (Top)
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(167.6000 mm, 74.8800 mm): Reference field of C15
+    @(168.7000 mm, 76.0500 mm): Pad 12 [unconnected-(U4-DIO4-Pad12)] of U4 on L1 (Top)
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(167.7000 mm, 72.4800 mm): Reference field of C16
+    @(166.6500 mm, 73.2000 mm): Pad 2 [+3V3] of C15 on L1 (Top)
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(167.7000 mm, 72.4800 mm): Reference field of C16
+    @(168.5500 mm, 73.2000 mm): Pad 1 [GND] of C15 on L1 (Top)
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(155.6800 mm, 110.9500 mm): Reference field of C5
+    @(156.0000 mm, 110.7500 mm): Pad 2 [GND] of U2 on L1 (Top)
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(155.6800 mm, 110.9500 mm): Reference field of C5
+    @(156.0000 mm, 111.7000 mm): Pad 3 [Net-(JP1-C)] of U2 on L1 (Top)
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(155.6800 mm, 110.9500 mm): Reference field of C5
+    @(156.0000 mm, 109.8000 mm): Pad 1 [+5V] of U2 on L1 (Top)
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(146.2875 mm, 96.5950 mm): Reference field of C12
+    @(145.1375 mm, 95.2750 mm): Pad 1 [/SCHEMA_PRINCIPAL/STM/NRST] of C13 on L1 (Top)
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(146.2875 mm, 96.5950 mm): Reference field of C12
+    @(147.0375 mm, 95.2750 mm): Pad 2 [GND] of C13 on L1 (Top)
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.5700 mm, 113.8625 mm): Reference field of R6
+    @(136.1000 mm, 113.2000 mm): Pad 2 [GND] of C7 on L1 (Top)
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(121.1700 mm, 110.8750 mm): Reference field of R5
+    @(119.8000 mm, 111.1000 mm): Pad 2 [/SCHEMA_PRINCIPAL/STM/NRST] of SW3 on L1 (Top)
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(122.0500 mm, 109.0000 mm): Reference field of SW3
+    @(122.9000 mm, 108.5000 mm): Pad 1 [/SCHEMA_PRINCIPAL/STM/BIN_USER] of C1 on L1 (Top)
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(122.0500 mm, 109.0000 mm): Reference field of SW3
+    @(122.6000 mm, 110.0500 mm): Pad 2 [/SCHEMA_PRINCIPAL/STM/NRST] of R5 on L1 (Top)
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(121.2200 mm, 107.5500 mm): Reference field of C1
+    @(119.8000 mm, 106.9000 mm): Pad 1 [GND] of SW3 on L1 (Top)
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(121.1700 mm, 100.9250 mm): Reference field of R1
+    @(119.8000 mm, 100.0000 mm): Pad 2 [/SCHEMA_PRINCIPAL/STM/BIN_USER] of SW1 on L1 (Top)
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(139.5700 mm, 113.9625 mm): Reference field of R7
+    @(138.4000 mm, 115.3250 mm): Pad 1 [Net-(J5-CC1)] of R6 on L1 (Top)
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.5700 mm, 113.8625 mm): Reference field of R6
+    @(136.1000 mm, 115.1000 mm): Pad 1 [Net-(Q1-G)] of C7 on L1 (Top)
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(143.5800 mm, 107.8500 mm): Reference field of C10
+    @(144.0000 mm, 108.8000 mm): Pad 2 [GND] of C11 on L1 (Top)
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(143.5800 mm, 107.8500 mm): Reference field of C10
+    @(144.0000 mm, 106.9000 mm): Pad 1 [+5V] of C11 on L1 (Top)
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(133.9000 mm, 121.8500 mm): Reference field of D2
+    @(134.7000 mm, 122.7000 mm): PTH pad SH [GND] of J5
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(134.4200 mm, 114.1500 mm): Reference field of C7
+    @(133.8000 mm, 115.3250 mm): Pad 1 [Net-(Q1-G)] of R4 on L1 (Top)
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(162.0800 mm, 110.8500 mm): Reference field of C8
+    @(162.5000 mm, 111.8000 mm): Pad 2 [GND] of C9 on L1 (Top)
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(162.0800 mm, 110.8500 mm): Reference field of C8
+    @(162.5000 mm, 109.9000 mm): Pad 1 [+3V3] of C9 on L1 (Top)
+
+** Found 11 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(122.7250 mm, 100.2250 mm): Track [/SCHEMA_PRINCIPAL/STM/BIN_USER] on L1 (Top), length 0.1768 mm
+    @(119.8000 mm, 100.0000 mm): Pad 2 [/SCHEMA_PRINCIPAL/STM/BIN_USER] of SW1 on L1 (Top)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(122.7250 mm, 100.2250 mm): Track [/SCHEMA_PRINCIPAL/STM/BIN_USER] on L1 (Top), length 0.1768 mm
+    @(155.6000 mm, 98.4000 mm): Pad 13 [/SCHEMA_PRINCIPAL/STM/BIN_USER] of U3 on L1 (Top)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(122.9000 mm, 108.5000 mm): Pad 1 [/SCHEMA_PRINCIPAL/STM/BIN_USER] of C1 on L1 (Top)
+    @(122.7250 mm, 100.2250 mm): Track [/SCHEMA_PRINCIPAL/STM/BIN_USER] on L1 (Top), length 0.1768 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(117.0000 mm, 66.0000 mm): Zone 'MASSE' [GND] on L1 (Top) and L2 (Bottom), priority 0
+    @(117.0000 mm, 66.0000 mm): Zone 'MASSE' [GND] on L1 (Top) and L2 (Bottom), priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(120.5125 mm, 84.4226 mm): Track [+3V3] on L1 (Top), length 19.5903 mm
+    @(119.5000 mm, 84.4000 mm): Track [+3V3] on L1 (Top), length 3.1113 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(121.7000 mm, 86.6000 mm): Track [+3V3] on L1 (Top), length 13.0002 mm
+    @(120.4000 mm, 88.1600 mm): PTH pad 1 [+3V3] of J3
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(149.8750 mm, 95.8000 mm): Pad 4 [/SCHEMA_PRINCIPAL/STM/NRST] of U3 on L1 (Top)
+    @(144.8075 mm, 95.7800 mm): Track [/SCHEMA_PRINCIPAL/STM/NRST] on L2 (Bottom), length 0.6788 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(149.8750 mm, 98.4000 mm): Pad 8 [Net-(U3-VCAP)] of U3 on L1 (Top)
+    @(151.7375 mm, 101.9750 mm): Pad 1 [Net-(U3-VCAP)] of C14 on L1 (Top)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(127.5000 mm, 84.3000 mm): Pad 1 [/SCHEMA_PRINCIPAL/STM/LED_USER] of D1 on L1 (Top)
+    @(149.8750 mm, 93.8500 mm): Pad 1 [/SCHEMA_PRINCIPAL/STM/LED_USER] of U3 on L1 (Top)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(120.4000 mm, 90.7000 mm): PTH pad 2 [/SCHEMA_PRINCIPAL/STM/SWIM] of J3
+    @(155.6000 mm, 95.1500 mm): Pad 18 [/SCHEMA_PRINCIPAL/STM/SWIM] of U3 on L1 (Top)
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(149.8750 mm, 99.7000 mm): Pad 10 [/SCHEMA_PRINCIPAL/RFM96/LABEL] of U3 on L1 (Top)
+    @(168.7000 mm, 91.1000 mm): Pad 5 [/SCHEMA_PRINCIPAL/RFM96/LABEL] of U4 on L1 (Top)
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Silkscreen clearance
+    - PTH inside courtyard
+    - NPTH inside courtyard
+    - Footprint component type doesn't match footprint pads
+    - Footprint not found in libraries
+
+** End of Report **

@@ -1,0 +1,2622 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "f410351b-f7c4-484d-9a5b-12205f039142")
+	(paper "A3")
+	(title_block
+		(title "Power Tree - Bilan energetique")
+		(date "${RELEASE_DATE}")
+		(rev "${REVISION}")
+		(company "${COMPANY}")
+		(comment 1 "${PROJECT_NAME}")
+		(comment 2 "${VARIANT}")
+	)
+	(lib_symbols)
+	(polyline
+		(pts
+			(xy 224.8 45.2) (xy 226 46) (xy 224.8 46.8)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 200 0 200 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "389d3517-bdee-4356-ab1f-782c9ba2451c")
+	)
+	(rectangle
+		(start 152 46)
+		(end 204 78)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 200 0 200 1)
+		)
+		(fill
+			(type color)
+			(color 250 230 250 1)
+		)
+		(uuid "3eaff5e5-d675-4938-b5a7-834299211678")
+	)
+	(polyline
+		(pts
+			(xy 84.8 61.2) (xy 86 62) (xy 84.8 62.8)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 252 134 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "42ceddff-f4b9-4827-9860-2fcbacd3ffd8")
+	)
+	(rectangle
+		(start 226 40)
+		(end 298 56)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 218 36 44 1)
+		)
+		(fill
+			(type color)
+			(color 255 240 240 1)
+		)
+		(uuid "4ce0ee70-ee4b-4257-83c3-d32735536021")
+	)
+	(rectangle
+		(start 226 60)
+		(end 298 76)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 218 36 44 1)
+		)
+		(fill
+			(type color)
+			(color 255 240 240 1)
+		)
+		(uuid "757ca367-d3a1-4436-affd-c56bc2694298")
+	)
+	(rectangle
+		(start 226 98)
+		(end 298 114)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 218 36 44 1)
+		)
+		(fill
+			(type color)
+			(color 255 240 240 1)
+		)
+		(uuid "afd9defa-aaac-4a53-800f-20688dd40e1f")
+	)
+	(rectangle
+		(start 20 46)
+		(end 72 78)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 252 134 0 1)
+		)
+		(fill
+			(type color)
+			(color 255 236 210 1)
+		)
+		(uuid "c4b0074f-2d1f-4de3-9eb4-5797ec4fbe31")
+	)
+	(rectangle
+		(start 226 80)
+		(end 298 96)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 218 36 44 1)
+		)
+		(fill
+			(type color)
+			(color 255 240 240 1)
+		)
+		(uuid "d04d1b16-31d4-4260-9116-10554851c5b5")
+	)
+	(polyline
+		(pts
+			(xy 224.8 85.2) (xy 226 86) (xy 224.8 86.8)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 200 0 200 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d4ec4233-652c-4727-b5fd-9807c195c977")
+	)
+	(polyline
+		(pts
+			(xy 224.8 103.2) (xy 226 104) (xy 224.8 104.8)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 200 0 200 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "df4e1e80-4d4c-4aea-ac88-25d279f16a52")
+	)
+	(rectangle
+		(start 86 46)
+		(end 138 78)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 252 134 0 1)
+		)
+		(fill
+			(type color)
+			(color 255 236 210 1)
+		)
+		(uuid "e4323b2c-c727-4b8a-8c0a-8fb031cb9613")
+	)
+	(polyline
+		(pts
+			(xy 150.8 61.2) (xy 152 62) (xy 150.8 62.8)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 252 134 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e54988bb-3fe1-4bd0-aa78-f8134d3c2126")
+	)
+	(polyline
+		(pts
+			(xy 224.8 65.2) (xy 226 66) (xy 224.8 66.8)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 200 0 200 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "f4757f48-8b9d-4085-9ec6-6c7b0b68ba6c")
+	)
+	(text_box "66 mJ"
+		(exclude_from_sim no)
+		(at 124.87 195 0)
+		(size 40 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "00d31759-a738-4f71-afd8-268599318613")
+	)
+	(text_box "293,4 mJ"
+		(exclude_from_sim no)
+		(at 94.87 213 0)
+		(size 30 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "01bd7903-8ae2-48f9-933a-83a3c73d27b1")
+	)
+	(text_box "36 mJ"
+		(exclude_from_sim no)
+		(at 124.87 189 0)
+		(size 40 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "02ef17fd-f3a1-4cd7-bd6c-40c3725a10fc")
+	)
+	(text_box "SF7"
+		(exclude_from_sim no)
+		(at 20.87 189 0)
+		(size 14 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 252 1)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(thickness 0.232)
+				(bold yes)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "05fed46f-798c-4b01-a14b-2b852f9d4c00")
+	)
+	(text_box "VBUS et +5V (avant LDO)"
+		(exclude_from_sim no)
+		(at 332 50.8 0)
+		(size 70 4.4)
+		(margins 0.3 0.3 0.3 0.3)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.45 1.45)
+				(color 0 0 127 1)
+			)
+			(justify left)
+		)
+		(uuid "0692a093-30e1-4835-8158-cdff4a9023c8")
+	)
+	(text_box "+5V"
+		(exclude_from_sim no)
+		(at 139 57 0)
+		(size 13 4.2)
+		(margins 0.3 0.3 0.3 0.3)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.5 1.5)
+				(thickness 0.225)
+				(bold yes)
+				(color 252 134 0 1)
+			)
+		)
+		(uuid "079aa7fa-1316-4371-a8fe-46cc12d52a73")
+	)
+	(text_box "U1  STM8S003F3P6"
+		(exclude_from_sim no)
+		(at 226 40 0)
+		(size 72 5.2)
+		(margins 1.2 1.2 1.2 1.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.7 1.7)
+				(thickness 0.255)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "07c34cdd-b1d9-492a-bf5c-3d99ab007a76")
+	)
+	(text_box "2,2 mA"
+		(exclude_from_sim no)
+		(at 138.87 157 0)
+		(size 20 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "0812394a-de9a-4ad8-a9aa-123759f00b61")
+	)
+	(text_box "87 mA"
+		(exclude_from_sim no)
+		(at 112.87 151 0)
+		(size 26 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "0a4b2758-a5b1-4aa8-b5af-b341ed6f56a4")
+	)
+	(text_box "472 mJ"
+		(exclude_from_sim no)
+		(at 124.87 213 0)
+		(size 40 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "0eae6e8a-a03c-4165-a07b-e4182d590501")
+	)
+	(text_box "5 mA"
+		(exclude_from_sim no)
+		(at 90.87 139 0)
+		(size 22 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "0ff36b09-0ee6-480e-8f9a-26970694aebe")
+	)
+	(text_box "SF9"
+		(exclude_from_sim no)
+		(at 20.87 201 0)
+		(size 14 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 252 1)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(thickness 0.232)
+				(bold yes)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "108f6ce9-1944-48e5-8132-c12c87a6afe8")
+	)
+	(text_box "118 mJ"
+		(exclude_from_sim no)
+		(at 124.87 201 0)
+		(size 40 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "1ba29198-db64-47d9-8b0a-76328dde317d")
+	)
+	(text_box "Radio +20 dBm"
+		(exclude_from_sim no)
+		(at 94.87 182 0)
+		(size 30 7)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 0 0 127 1)
+		)
+		(fill
+			(type color)
+			(color 0 0 127 1)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.7 1.7)
+				(thickness 0.255)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+		)
+		(uuid "1e5ded90-6b3e-49c7-a32e-7a6bf6710d93")
+	)
+	(text_box "1319 ms"
+		(exclude_from_sim no)
+		(at 34.87 219 0)
+		(size 30 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "1fb00f06-8bd7-4135-b076-b4fc66e32077")
+	)
+	(text_box "22,6 mJ"
+		(exclude_from_sim no)
+		(at 94.87 189 0)
+		(size 30 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "213f6779-533b-455d-a76c-407e8e8ad16e")
+	)
+	(text_box "RFM96W"
+		(exclude_from_sim no)
+		(at 112.87 132 0)
+		(size 26 7)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 0 0 127 1)
+		)
+		(fill
+			(type color)
+			(color 0 0 127 1)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.8 1.8)
+				(thickness 0.27)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+		)
+		(uuid "263311df-cfb6-4ed5-b5ad-87eb7f12d62d")
+	)
+	(text_box "[${#}] ${SHEETNAME}"
+		(exclude_from_sim no)
+		(at 80.01 19.05 0)
+		(size 200 13.3319)
+		(margins 2 2 2 2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 6 6)
+				(thickness 0.9)
+				(bold yes)
+				(color 162 22 34 1)
+			)
+		)
+		(uuid "37b8a303-168f-478a-b466-756b4fe153fb")
+	)
+	(text_box "4  Émission +20 dBm, LED pilotée (pointe)"
+		(exclude_from_sim no)
+		(at 20.87 157 0)
+		(size 70 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 252 1)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(thickness 0.232)
+				(bold yes)
+				(color 0 0 127 1)
+			)
+			(justify left)
+		)
+		(uuid "389d3d2c-a2e6-427c-a39a-82467f6781fc")
+	)
+	(text_box "741 ms"
+		(exclude_from_sim no)
+		(at 34.87 213 0)
+		(size 30 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "3a5921d9-db50-43e7-9b8c-3014dc33346a")
+	)
+	(text_box "D3 / D4  LED alim. et LED pilotée"
+		(exclude_from_sim no)
+		(at 226 80 0)
+		(size 72 5.2)
+		(margins 1.2 1.2 1.2 1.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.7 1.7)
+				(thickness 0.255)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "3b005da2-a5c0-4078-8509-a49afdd53c90")
+	)
+	(text_box "Total +3V3"
+		(exclude_from_sim no)
+		(at 158.87 132 0)
+		(size 28 7)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 0 0 127 1)
+		)
+		(fill
+			(type color)
+			(color 0 0 127 1)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.8 1.8)
+				(thickness 0.27)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+		)
+		(uuid "4256dc1c-05ac-4e44-86e6-26093dbfdb5a")
+	)
+	(text_box "I2C : 4,7 kΩ, 0,7 mA par ligne tenue à 0\nSWIM et UART : courant négligeable"
+		(exclude_from_sim no)
+		(at 226 103.2 0)
+		(size 72 10.6)
+		(margins 1.2 1.2 1.2 1.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.45 1.45)
+				(color 0 0 127 1)
+			)
+			(justify left top)
+		)
+		(uuid "462e5a91-02d1-41df-9209-d46b9d6a9e88")
+	)
+	(text_box "BILAN DE COURANT  -  par mode de fonctionnement (typ. 25 °C, VBUS = 5 V)"
+		(exclude_from_sim no)
+		(at 20 124 0)
+		(size 300 6)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 0 0 127 1)
+			)
+			(justify left)
+		)
+		(uuid "470924f1-67fc-4ea0-ab5e-eaea5535c804")
+	)
+	(text_box "≈ 1,1 mA chacune (rouges, 1,2 kΩ, VF 2 V)"
+		(exclude_from_sim no)
+		(at 226 85.2 0)
+		(size 72 10.6)
+		(margins 1.2 1.2 1.2 1.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.45 1.45)
+				(color 0 0 127 1)
+			)
+			(justify left top)
+		)
+		(uuid "4d9fcd2d-1838-4ab9-914e-b932415fedca")
+	)
+	(text_box "Radio +17 dBm"
+		(exclude_from_sim no)
+		(at 64.87 182 0)
+		(size 30 7)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 0 0 127 1)
+		)
+		(fill
+			(type color)
+			(color 0 0 127 1)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.7 1.7)
+				(thickness 0.255)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+		)
+		(uuid "4dd45c14-eb35-43ad-b546-5cff3e03e83c")
+	)
+	(text_box "POWER TREE  -  USB-C 5 V, un seul rail 3,3 V (LDO AP2112K-3.3)"
+		(exclude_from_sim no)
+		(at 20 36 0)
+		(size 300 6)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 0 0 127 1)
+			)
+			(justify left)
+		)
+		(uuid "4f2f1c59-a69d-4e06-b004-e2004394a83e")
+	)
+	(text_box "HYPOTHÈSES ET SOURCES (typ. 25 °C)\n- STM8S003F3 : fiche ST, exécution en Flash à 16 MHz, budget 5 mA retenu.\n- RFM96W : fiche HopeRF RFM95/96/97/98(W) et Semtech SX1276 ; sortie PA_BOOST seule.\n- AP2112K-3.3 : fiche Diodes Inc. ; chute SS14 ≈ 0,4 V à 130 mA.\n- LED rouge GTG3216SURC : (3,3 - 2,0) V / 1,2 kΩ ≈ 1,1 mA. Références : boutique InspireTech.\n- Temps d'antenne : calcul LoRa, 20 octets, en-tête explicite, CRC actif."
+		(exclude_from_sim no)
+		(at 180 182 0)
+		(size 118 30)
+		(margins 1.5 1.5 1.5 1.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type color)
+			(color 250 250 238 1)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.45 1.45)
+				(color 0 0 127 1)
+			)
+			(justify left top)
+		)
+		(uuid "505b6ba4-74d3-4f70-805b-b762692cc617")
+	)
+	(text_box "0,2 µA"
+		(exclude_from_sim no)
+		(at 112.87 139 0)
+		(size 26 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "553ad3f5-a836-4d8f-90d1-de23806e986d")
+	)
+	(text_box "11 mA"
+		(exclude_from_sim no)
+		(at 112.87 145 0)
+		(size 26 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "568ce8bb-f7e7-4904-b43c-2625c0bb2040")
+	)
+	(text_box "PROTECTION"
+		(exclude_from_sim no)
+		(at 86 46 0)
+		(size 52 5.2)
+		(margins 1.2 1.2 1.2 1.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.8 1.8)
+				(thickness 0.27)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "577ecd22-b548-42bb-a420-b57cb1f45c93")
+	)
+	(text_box "VBUS 4,75 - 5,25 V\nCC1 / CC2 : 5,1 kΩ vers GND\n500 mA max. (USB 2.0 par défaut)\nCapacité sur VBUS ≤ 10 µF"
+		(exclude_from_sim no)
+		(at 20 51.4 0)
+		(size 52 26.4)
+		(margins 1.2 1.2 1.2 1.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.5 1.5)
+				(color 0 0 127 1)
+			)
+			(justify left top)
+		)
+		(uuid "5ee26498-edbb-478b-a9c0-5c7a21250725")
+	)
+	(text_box "1,1 mA"
+		(exclude_from_sim no)
+		(at 138.87 139 0)
+		(size 20 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "609d3112-5f56-40d0-859b-b91fe50db0b6")
+	)
+	(text_box "0,64 W"
+		(exclude_from_sim no)
+		(at 212.87 157 0)
+		(size 26 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "60d8f4f2-e83d-429b-97a0-c066e48eaa3e")
+	)
+	(text_box "J2 SWIM  ·  J3 UART  ·  J4 I2C"
+		(exclude_from_sim no)
+		(at 226 98 0)
+		(size 72 5.2)
+		(margins 1.2 1.2 1.2 1.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.7 1.7)
+				(thickness 0.255)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "60db5d4d-d761-4a88-b185-a9f7a21d8a5f")
+	)
+	(text_box "SF8"
+		(exclude_from_sim no)
+		(at 20.87 195 0)
+		(size 14 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 252 1)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(thickness 0.232)
+				(bold yes)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "61228d14-c629-4ef6-b9d9-013d655fd240")
+	)
+	(text_box "103 ms"
+		(exclude_from_sim no)
+		(at 34.87 195 0)
+		(size 30 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "64c029ac-5c65-4715-8ab9-8a5491b7ec3a")
+	)
+	(text_box "1  Radio en sleep, STM8 actif, LED alim."
+		(exclude_from_sim no)
+		(at 20.87 139 0)
+		(size 70 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 252 1)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(thickness 0.232)
+				(bold yes)
+				(color 0 0 127 1)
+			)
+			(justify left)
+		)
+		(uuid "652991d8-ccc7-48b4-98f5-ff05c438274e")
+	)
+	(text_box "127,3 mA"
+		(exclude_from_sim no)
+		(at 186.87 157 0)
+		(size 26 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type color)
+			(color 214 240 214 1)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "662e749e-7c09-4ad6-bf66-6ba489cc8b42")
+	)
+	(text_box "94,2 mA"
+		(exclude_from_sim no)
+		(at 158.87 151 0)
+		(size 28 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(thickness 0.232)
+				(bold yes)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "6770217c-e3bd-4008-b474-e6eccc50ad3b")
+	)
+	(text_box "Mode"
+		(exclude_from_sim no)
+		(at 20.87 132 0)
+		(size 70 7)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 0 0 127 1)
+		)
+		(fill
+			(type color)
+			(color 0 0 127 1)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.8 1.8)
+				(thickness 0.27)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+		)
+		(uuid "67f2e9f2-9605-4311-b3a3-3195f91f19b5")
+	)
+	(text_box "3  Émission +17 dBm, LED pilotée"
+		(exclude_from_sim no)
+		(at 20.87 151 0)
+		(size 70 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 252 1)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(thickness 0.232)
+				(bold yes)
+				(color 0 0 127 1)
+			)
+			(justify left)
+		)
+		(uuid "69cf6575-28c6-4ef6-b642-3a9d0a15a963")
+	)
+	(text_box "31 mW"
+		(exclude_from_sim no)
+		(at 212.87 139 0)
+		(size 26 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "6a51f295-07fd-4076-8053-d14d9d388c24")
+	)
+	(text_box "6,1 mA"
+		(exclude_from_sim no)
+		(at 158.87 139 0)
+		(size 28 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(thickness 0.232)
+				(bold yes)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "71432248-ca75-408e-817c-1667d4921c16")
+	)
+	(text_box "57 ms"
+		(exclude_from_sim no)
+		(at 34.87 189 0)
+		(size 30 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "7182a3d8-c47f-4643-83b3-8405c9612392")
+	)
+	(text_box "D2 SMBJ5.0A : TVS / ESD sur VBUS\nF1 1206L050YR, maintien 500 mA\nD1 SS14 (≈ 0,4 V) ou\nQ1 AO3401A (≈ 0 V) : inversion"
+		(exclude_from_sim no)
+		(at 86 51.4 0)
+		(size 52 26.4)
+		(margins 1.2 1.2 1.2 1.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.5 1.5)
+				(color 0 0 127 1)
+			)
+			(justify left top)
+		)
+		(uuid "72a063b0-6b1a-4de4-84f4-8afbc5c1dcda")
+	)
+	(text_box "+3V3"
+		(exclude_from_sim no)
+		(at 205 57 0)
+		(size 12 4.2)
+		(margins 0.3 0.3 0.3 0.3)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.5 1.5)
+				(thickness 0.225)
+				(bold yes)
+				(color 200 0 200 1)
+			)
+		)
+		(uuid "748261b5-8429-4179-a510-e0d707249d61")
+	)
+	(text_box "378,7 mJ"
+		(exclude_from_sim no)
+		(at 64.87 219 0)
+		(size 30 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "774ed7bd-410e-4cd4-a2c9-d64cd08f1bc2")
+	)
+	(text_box "371 ms"
+		(exclude_from_sim no)
+		(at 34.87 207 0)
+		(size 30 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "7bee2297-8b1f-4fb4-b1d2-46155fab490b")
+	)
+	(text_box "840 mJ"
+		(exclude_from_sim no)
+		(at 124.87 219 0)
+		(size 40 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "7e0a14bc-5275-46c2-84ab-32391fd7a81a")
+	)
+	(text_box "I VBUS = Total +3V3 + Iq du LDO (55 µA) : un régulateur linéaire tire en entrée le courant de sa sortie. P entrée = 5 V x I VBUS."
+		(exclude_from_sim no)
+		(at 20.87 164 0)
+		(size 218 4.5)
+		(margins 0.3 0.3 0.3 0.3)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.4 1.4)
+				(color 110 110 110 1)
+			)
+			(justify left)
+		)
+		(uuid "81793321-7aa7-4777-8e1a-b3837c847a2e")
+	)
+	(text_box "ÉNERGIE PAR MESSAGE  -  20 octets, BW 125 kHz, CR 4/5"
+		(exclude_from_sim no)
+		(at 20 174 0)
+		(size 300 6)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 0 0 127 1)
+			)
+			(justify left)
+		)
+		(uuid "86f717c1-ff82-40d2-96b1-8f7cef84e615")
+	)
+	(text_box "86 mW"
+		(exclude_from_sim no)
+		(at 212.87 145 0)
+		(size 26 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "87c39d5f-eeb8-4add-ad3f-594fd1ae5e1c")
+	)
+	(text_box "MARGES À LA POINTE D'ÉMISSION (≈ 127 mA)\nLDO 600 mA : x 4,7  ·  PTC 500 mA : x 3,9  ·  USB 500 mA : x 3,9\nDissipation LDO : (4,25 à 4,9 - 3,3) x 0,127 ≈ 0,12 à 0,20 W,\npar salves brèves (≤ 1,3 s par message)"
+		(exclude_from_sim no)
+		(at 312 95 0)
+		(size 96 22)
+		(margins 1.5 1.5 1.5 1.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type color)
+			(color 214 240 214 1)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.45 1.45)
+				(color 0 0 127 1)
+			)
+			(justify left top)
+		)
+		(uuid "8b85c3a1-0f63-40b6-a265-415657738689")
+	)
+	(text_box "185 ms"
+		(exclude_from_sim no)
+		(at 34.87 201 0)
+		(size 30 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "90aabf3f-457c-4b53-a63b-a7a6332c242c")
+	)
+	(text_box "VÉRIFICATION DE LA RÉGULATION (pire cas)\nVBUS min. 4,75 V - F1 ≈ 0,1 V - D1 SS14 ≈ 0,4 V = 4,25 V à l'entrée du LDO\nAP2112K : 3,3 + 0,25 = 3,55 V requis → marge ≈ 0,7 V : OK\nAMS1117 : 3,3 + 1,1 ≈ 4,4 V requis → insuffisant derrière une Schottky ;\nAMS1117 seulement avec Q1 AO3401A (chute quasi nulle)."
+		(exclude_from_sim no)
+		(at 312 66 0)
+		(size 96 26)
+		(margins 1.5 1.5 1.5 1.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type color)
+			(color 250 250 238 1)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.45 1.45)
+				(color 0 0 127 1)
+			)
+			(justify left top)
+		)
+		(uuid "95298f63-65d5-4853-8293-0640964c05ab")
+	)
+	(text_box "17,1 mA"
+		(exclude_from_sim no)
+		(at 158.87 145 0)
+		(size 28 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(thickness 0.232)
+				(bold yes)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "9ac2e730-92d6-4b9c-a92a-33f85cc64ea1")
+	)
+	(text_box "SF12"
+		(exclude_from_sim no)
+		(at 20.87 219 0)
+		(size 14 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 252 1)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(thickness 0.232)
+				(bold yes)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "9d0ed688-a344-4d37-9f39-9772294707b7")
+	)
+	(text_box "SF10"
+		(exclude_from_sim no)
+		(at 20.87 207 0)
+		(size 14 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 252 1)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(thickness 0.232)
+				(bold yes)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "a0a1241b-d118-46e1-9c84-e5bd89420417")
+	)
+	(text_box "40,8 mJ"
+		(exclude_from_sim no)
+		(at 94.87 195 0)
+		(size 30 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "a1dd99fc-d09e-42bb-a2c4-1fe61724ac60")
+	)
+	(text_box "LÉGENDE"
+		(exclude_from_sim no)
+		(at 312 44 0)
+		(size 40 5)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.7 1.7)
+				(thickness 0.255)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "a57a3ad3-3364-40ab-8bd4-eeed7877b3f7")
+	)
+	(text_box "94,3 mA"
+		(exclude_from_sim no)
+		(at 186.87 151 0)
+		(size 26 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "a7c5a976-52b3-4588-96b3-2cfdf5fdba7a")
+	)
+	(text_box "+3V3 (rail unique)"
+		(exclude_from_sim no)
+		(at 332 56.8 0)
+		(size 70 4.4)
+		(margins 0.3 0.3 0.3 0.3)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.45 1.45)
+				(color 0 0 127 1)
+			)
+			(justify left)
+		)
+		(uuid "ad4ad37c-fdce-4a97-bb62-fa73d492f0cd")
+	)
+	(text_box "Carte, VBUS, +20 dBm"
+		(exclude_from_sim no)
+		(at 124.87 182 0)
+		(size 40 7)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 0 0 127 1)
+		)
+		(fill
+			(type color)
+			(color 0 0 127 1)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.7 1.7)
+				(thickness 0.255)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+		)
+		(uuid "addeec12-33ab-4a7b-b301-e1b14dd8e74e")
+	)
+	(text_box "5 mA"
+		(exclude_from_sim no)
+		(at 90.87 157 0)
+		(size 22 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "aeb6d6ee-8793-43eb-b2f3-b52b555edb50")
+	)
+	(text_box "U2  RFM96W 433 MHz"
+		(exclude_from_sim no)
+		(at 226 60 0)
+		(size 72 5.2)
+		(margins 1.2 1.2 1.2 1.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.7 1.7)
+				(thickness 0.255)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "b01f25b1-1ae3-4ceb-86a9-d7c4d8798008")
+	)
+	(text_box "P entrée"
+		(exclude_from_sim no)
+		(at 212.87 132 0)
+		(size 26 7)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 0 0 127 1)
+		)
+		(fill
+			(type color)
+			(color 0 0 127 1)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.8 1.8)
+				(thickness 0.27)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+		)
+		(uuid "b2621841-725d-45b7-916f-169c6d936663")
+	)
+	(text_box "E = U x I x t. Radio : 3,3 V x I(TX) x temps d'antenne. Carte : 5 V x 127,3 mA x temps d'antenne. Chaque pas de SF double l'énergie : choisir le SF le plus bas qui passe."
+		(exclude_from_sim no)
+		(at 20.87 226 0)
+		(size 144 8)
+		(margins 0.3 0.3 0.3 0.3)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.4 1.4)
+				(color 110 110 110 1)
+			)
+			(justify left top)
+		)
+		(uuid "b61a7214-3d25-4462-8661-10018bcdadc5")
+	)
+	(text_box "0,47 W"
+		(exclude_from_sim no)
+		(at 212.87 151 0)
+		(size 26 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "b7363dd0-36e9-4f8f-9b6e-4cc0a2754568")
+	)
+	(text_box "STM8"
+		(exclude_from_sim no)
+		(at 90.87 132 0)
+		(size 22 7)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 0 0 127 1)
+		)
+		(fill
+			(type color)
+			(color 0 0 127 1)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.8 1.8)
+				(thickness 0.27)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+		)
+		(uuid "b85ab366-1903-4113-99f0-7ef9400b91cb")
+	)
+	(text_box "73,3 mJ"
+		(exclude_from_sim no)
+		(at 94.87 201 0)
+		(size 30 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "b867a4ae-db2b-45a1-afd5-443a5c390128")
+	)
+	(text_box "5 mA"
+		(exclude_from_sim no)
+		(at 90.87 145 0)
+		(size 22 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "b9d0eb12-5d45-49b9-bcde-cefa437d375b")
+	)
+	(text_box "TX : 120 mA @ +20 dBm, 87 mA @ +17 dBm\nRX ≈ 11 mA, veille 1,6 mA, sleep 0,2 µA"
+		(exclude_from_sim no)
+		(at 226 65.2 0)
+		(size 72 10.6)
+		(margins 1.2 1.2 1.2 1.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.45 1.45)
+				(color 0 0 127 1)
+			)
+			(justify left top)
+		)
+		(uuid "bb5ef217-48e9-4a95-bad8-2fd5f73dbe45")
+	)
+	(text_box "127,2 mA"
+		(exclude_from_sim no)
+		(at 158.87 157 0)
+		(size 28 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type color)
+			(color 214 240 214 1)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(thickness 0.232)
+				(bold yes)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "becd5f25-5a3f-4a9a-8dfc-3036dd1a0022")
+	)
+	(text_box "120 mA"
+		(exclude_from_sim no)
+		(at 112.87 157 0)
+		(size 26 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "c054076f-977d-4111-8cc5-213eda57b605")
+	)
+	(text_box "1,1 mA"
+		(exclude_from_sim no)
+		(at 138.87 145 0)
+		(size 20 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "d036eb41-a79a-4f85-b22d-fd1c32940ff2")
+	)
+	(text_box "LED"
+		(exclude_from_sim no)
+		(at 138.87 132 0)
+		(size 20 7)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 0 0 127 1)
+		)
+		(fill
+			(type color)
+			(color 0 0 127 1)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.8 1.8)
+				(thickness 0.27)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+		)
+		(uuid "d187a82b-98c5-48ba-9fa9-7ed2c85574a3")
+	)
+	(text_box "146,9 mJ"
+		(exclude_from_sim no)
+		(at 94.87 207 0)
+		(size 30 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "d222f101-bcc4-4578-a8d0-791035024b5d")
+	)
+	(text_box "53,1 mJ"
+		(exclude_from_sim no)
+		(at 64.87 201 0)
+		(size 30 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "d2ab5151-7423-4256-a983-52d3ae61ef72")
+	)
+	(text_box "29,6 mJ"
+		(exclude_from_sim no)
+		(at 64.87 195 0)
+		(size 30 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "d34d1e53-3662-4586-b2ba-671515bfad33")
+	)
+	(text_box "≈ 4 à 5 mA à 16 MHz (HSI)\nmode Halt : quelques µA"
+		(exclude_from_sim no)
+		(at 226 45.2 0)
+		(size 72 10.6)
+		(margins 1.2 1.2 1.2 1.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.45 1.45)
+				(color 0 0 127 1)
+			)
+			(justify left top)
+		)
+		(uuid "d65dbe82-d892-450c-8285-642c6b8aed2b")
+	)
+	(text_box "SF"
+		(exclude_from_sim no)
+		(at 20.87 182 0)
+		(size 14 7)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 0 0 127 1)
+		)
+		(fill
+			(type color)
+			(color 0 0 127 1)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.7 1.7)
+				(thickness 0.255)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+		)
+		(uuid "d71fa822-8d6a-4748-a590-3d8ec03ce88c")
+	)
+	(text_box "16,4 mJ"
+		(exclude_from_sim no)
+		(at 64.87 189 0)
+		(size 30 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "d91a1315-f30b-4bc4-87f4-b560342edd2b")
+	)
+	(text_box "17,2 mA"
+		(exclude_from_sim no)
+		(at 186.87 145 0)
+		(size 26 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "dafb6e3a-8503-42b0-a570-7d10ed732b5b")
+	)
+	(text_box "Temps d'antenne"
+		(exclude_from_sim no)
+		(at 34.87 182 0)
+		(size 30 7)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 0 0 127 1)
+		)
+		(fill
+			(type color)
+			(color 0 0 127 1)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.7 1.7)
+				(thickness 0.255)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+		)
+		(uuid "db474e30-ca72-41e6-a3dd-ceb4a2af239a")
+	)
+	(text_box "212,7 mJ"
+		(exclude_from_sim no)
+		(at 64.87 213 0)
+		(size 30 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "e30d45ba-611d-45da-b56b-da3f1741a529")
+	)
+	(text_box "106,5 mJ"
+		(exclude_from_sim no)
+		(at 64.87 207 0)
+		(size 30 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "e31b072d-87a5-4135-bdd0-ebe7471dfb25")
+	)
+	(text_box "2,2 mA"
+		(exclude_from_sim no)
+		(at 138.87 151 0)
+		(size 20 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "e3d520de-39ee-4ec6-adb6-61ce7cf059ea")
+	)
+	(text_box "5 mA"
+		(exclude_from_sim no)
+		(at 90.87 151 0)
+		(size 22 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "e4645771-e1e7-48dc-9069-4668300cb370")
+	)
+	(text_box "600 mA, chute 250 mV @ 600 mA\nIq 55 µA, EN relié à VIN\nCin et Cout : 1 µF céramique min.\nP = (VIN - 3,3 V) x I"
+		(exclude_from_sim no)
+		(at 152 51.4 0)
+		(size 52 26.4)
+		(margins 1.2 1.2 1.2 1.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.5 1.5)
+				(color 0 0 127 1)
+			)
+			(justify left top)
+		)
+		(uuid "e83b45b2-0881-40f0-8e6a-22587344eb87")
+	)
+	(text_box "I VBUS"
+		(exclude_from_sim no)
+		(at 186.87 132 0)
+		(size 26 7)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 0 0 127 1)
+		)
+		(fill
+			(type color)
+			(color 0 0 127 1)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.8 1.8)
+				(thickness 0.27)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+		)
+		(uuid "e89564e8-f2b7-49bf-90ed-9e14178ed5b9")
+	)
+	(text_box "RÉGLEMENTATION 433 MHz\n+20 dBm = 100 mW. En Europe, la bande 433,05 - 434,79 MHz est limitée à 10 mW PAR (ERC/REC 70-03) : vérifier la règle locale. En salle : +2 dBm (RegPaConfig = 0x80)."
+		(exclude_from_sim no)
+		(at 180 215 0)
+		(size 118 18)
+		(margins 1.5 1.5 1.5 1.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 218 36 44 1)
+		)
+		(fill
+			(type color)
+			(color 255 240 240 1)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.45 1.45)
+				(color 218 36 44 1)
+			)
+			(justify left top)
+		)
+		(uuid "ec4149e5-2116-4125-b3d5-b3c0801a12ed")
+	)
+	(text_box "U3  LDO AP2112K-3.3"
+		(exclude_from_sim no)
+		(at 152 46 0)
+		(size 52 5.2)
+		(margins 1.2 1.2 1.2 1.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.8 1.8)
+				(thickness 0.27)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "efd6eb5a-a026-4343-b6e3-c129c5360ef0")
+	)
+	(text_box "SF11"
+		(exclude_from_sim no)
+		(at 20.87 213 0)
+		(size 14 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 252 1)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(thickness 0.232)
+				(bold yes)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "f02abfb3-de3e-4153-a7f1-682905c09c9a")
+	)
+	(text_box "2  Réception continue"
+		(exclude_from_sim no)
+		(at 20.87 145 0)
+		(size 70 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 252 1)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(thickness 0.232)
+				(bold yes)
+				(color 0 0 127 1)
+			)
+			(justify left)
+		)
+		(uuid "f14393fc-3e30-4872-b15d-f0d608fe39fe")
+	)
+	(text_box "VBUS"
+		(exclude_from_sim no)
+		(at 73 57 0)
+		(size 13 4.2)
+		(margins 0.3 0.3 0.3 0.3)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.5 1.5)
+				(thickness 0.225)
+				(bold yes)
+				(color 252 134 0 1)
+			)
+		)
+		(uuid "f53aa977-0035-479b-85c6-5103755d9055")
+	)
+	(text_box "J1  USB-C (alimentation)"
+		(exclude_from_sim no)
+		(at 20 46 0)
+		(size 52 5.2)
+		(margins 1.2 1.2 1.2 1.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.8 1.8)
+				(thickness 0.27)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "f6788e56-368f-44a0-9290-0aa3a3235384")
+	)
+	(text_box "522,3 mJ"
+		(exclude_from_sim no)
+		(at 94.87 219 0)
+		(size 30 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "f7b67f05-46ef-479d-b96a-80e6027c73a9")
+	)
+	(text_box "236 mJ"
+		(exclude_from_sim no)
+		(at 124.87 207 0)
+		(size 40 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "fd7cedf5-fe16-4532-b5f2-5d3d4e358324")
+	)
+	(text_box "6,2 mA"
+		(exclude_from_sim no)
+		(at 186.87 139 0)
+		(size 26 6)
+		(margins 1 1 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "fe626733-c29e-47a4-9661-f2106fc8714a")
+	)
+	(polyline
+		(pts
+			(xy 312 59) (xy 330 59)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 200 0 200 1)
+		)
+		(uuid "4904f789-532d-4f08-83d5-c47febef5fb8")
+	)
+	(polyline
+		(pts
+			(xy 72 62) (xy 86 62)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 252 134 0 1)
+		)
+		(uuid "5970f7df-4af9-4d77-a91f-ad445b845ee6")
+	)
+	(polyline
+		(pts
+			(xy 214 44) (xy 214 118)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 200 0 200 1)
+		)
+		(uuid "6c4891ee-2009-4fa6-bca9-1340b43f3255")
+	)
+	(polyline
+		(pts
+			(xy 214 66) (xy 226 66)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 200 0 200 1)
+		)
+		(uuid "75173a5c-80b4-4318-99d4-935d0b26457e")
+	)
+	(polyline
+		(pts
+			(xy 138 62) (xy 152 62)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 252 134 0 1)
+		)
+		(uuid "76a7175b-ee1f-4ebd-8ad4-1690c59eee18")
+	)
+	(polyline
+		(pts
+			(xy 204 62) (xy 214 62)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 200 0 200 1)
+		)
+		(uuid "7ba8194f-94d7-4a8d-9e57-68451aad5c5b")
+	)
+	(polyline
+		(pts
+			(xy 214 46) (xy 226 46)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 200 0 200 1)
+		)
+		(uuid "ab7cce7e-b65c-44ce-acd5-fe7cdb46930a")
+	)
+	(polyline
+		(pts
+			(xy 214 86) (xy 226 86)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 200 0 200 1)
+		)
+		(uuid "c2de1437-72dc-4f0b-aa61-e54e92ade9c0")
+	)
+	(polyline
+		(pts
+			(xy 214 104) (xy 226 104)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 200 0 200 1)
+		)
+		(uuid "c3c9560b-b390-49c1-8b5d-687834b93d76")
+	)
+	(polyline
+		(pts
+			(xy 312 53) (xy 330 53)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 252 134 0 1)
+		)
+		(uuid "ce3cad08-b6c2-4567-822a-1fef3edd4d1f")
+	)
+)

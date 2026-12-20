@@ -1,0 +1,1541 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "97ac61af-c765-4897-a6aa-5034c3628d8d")
+	(paper "A3")
+	(title_block
+		(title "Power - Sequencing")
+		(date "${RELEASE_DATE}")
+		(rev "${REVISION}")
+		(company "${COMPANY}")
+		(comment 1 "${PROJECT_NAME}")
+		(comment 2 "${VARIANT}")
+	)
+	(lib_symbols)
+	(polyline
+		(pts
+			(xy 215 106.4) (xy 214 107) (xy 215 107.6)
+		)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 162 22 34 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1b5deec9-011e-470c-9111-9123cf5919ec")
+	)
+	(polyline
+		(pts
+			(xy 122 88.1) (xy 131 88.1) (xy 135 85.9) (xy 204 85.9)
+		)
+		(stroke
+			(width 0.5)
+			(type dash)
+			(color 90 40 160 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "2ec2432b-d7d8-477f-b1e8-0650e3ef0f13")
+	)
+	(polyline
+		(pts
+			(xy 253 106.4) (xy 254 107) (xy 253 107.6)
+		)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 162 22 34 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "3f865e90-d5f7-417f-9acb-9d4fe4775c9f")
+	)
+	(polyline
+		(pts
+			(xy 213 106.4) (xy 214 107) (xy 213 107.6)
+		)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 162 22 34 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "4d620abb-59f1-4be2-a5cc-656323bc7891")
+	)
+	(polyline
+		(pts
+			(xy 122 80.48) (xy 140 80.48) (xy 140.8 76.08) (xy 400 76.08)
+		)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 0 120 200 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "52ef5067-4427-426b-aab0-d577f593e3c8")
+	)
+	(polyline
+		(pts
+			(xy 122 72.86) (xy 131 72.86) (xy 135 68.46) (xy 400 68.46)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 200 0 200 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "85de5a6b-b3a1-4eea-841b-9eb10d838ae6")
+	)
+	(polyline
+		(pts
+			(xy 205 106.4) (xy 204 107) (xy 205 107.6)
+		)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 162 22 34 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "98769569-9ff3-44bd-bf86-8059db155f8a")
+	)
+	(polyline
+		(pts
+			(xy 122 57.62) (xy 128 57.62) (xy 129.5 53.22) (xy 400 53.22)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 252 134 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "9a090968-c127-406e-8838-fbfe5462e340")
+	)
+	(polyline
+		(pts
+			(xy 145 106.4) (xy 144 107) (xy 145 107.6)
+		)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 162 22 34 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "a36f90e2-b5db-4f2d-a5d0-7bd2b699f910")
+	)
+	(polyline
+		(pts
+			(xy 122 95.72) (xy 142 95.72) (xy 143 91.32) (xy 258 91.32) (xy 258 95.72) (xy 274 95.72) (xy 274 91.32)
+			(xy 400 91.32)
+		)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 53 123 38 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b5a338e1-bca3-4b2c-b530-66c68198ba87")
+	)
+	(polyline
+		(pts
+			(xy 204 85.9) (xy 204 88.1) (xy 214 88.1) (xy 214 85.9)
+		)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 90 40 160 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "bf0ba95c-4fec-4ce7-b659-f2839d3d4b8b")
+	)
+	(polyline
+		(pts
+			(xy 216 140) (xy 216 180) (xy 402 180)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "c06eefb3-493c-40c6-b3c3-be637f7fbaee")
+	)
+	(polyline
+		(pts
+			(xy 216 179.4) (xy 236 179.4) (xy 236 175) (xy 264 175) (xy 264 144) (xy 326 144) (xy 326 175) (xy 338 175)
+			(xy 338 166) (xy 376 166) (xy 376 179.4) (xy 402 179.4)
+		)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 0 120 200 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d1d30215-9d65-452c-b4c8-885171c0aa4e")
+	)
+	(polyline
+		(pts
+			(xy 122 65.24) (xy 129.5 65.24) (xy 131 60.84) (xy 400 60.84)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 252 134 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ecea3673-266d-44c3-9a52-fc89cf7918d0")
+	)
+	(polyline
+		(pts
+			(xy 203 106.4) (xy 204 107) (xy 203 107.6)
+		)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 162 22 34 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ecfdb2a6-687f-4518-bbd7-ad4ab99e5c57")
+	)
+	(polyline
+		(pts
+			(xy 259 98.94) (xy 273 98.94) (xy 273 103.34) (xy 259 103.34) (xy 259 98.94)
+		)
+		(stroke
+			(width 0.4)
+			(type solid)
+			(color 0 0 127 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "f6238727-a2ad-47ad-90ea-0e0cd9e797d4")
+	)
+	(text_box "RF_RESET : 0 seulement pour le reset, jamais forcé à 1 (Hi-Z au repos)."
+		(exclude_from_sim no)
+		(at 260 80.7 0)
+		(size 92 3.6)
+		(margins 0.2 0.2 0.2 0.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.25 1.25)
+				(color 90 40 160 1)
+			)
+			(justify left)
+		)
+		(uuid "01751622-38a3-41e9-a2be-6e75f2a43552")
+	)
+	(text_box "radio prête"
+		(exclude_from_sim no)
+		(at 255 38.5 0)
+		(size 24 3.6)
+		(margins 0.2 0.2 0.2 0.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.3 1.3)
+				(color 53 123 38 1)
+			)
+			(justify left)
+		)
+		(uuid "01e61d61-2f23-4d70-9e10-02316c6aa7cf")
+	)
+	(text_box "TX : 120 mA @ +20 dBm\n57 ms (SF7) à 1,3 s (SF12)"
+		(exclude_from_sim no)
+		(at 266 145 0)
+		(size 58 8)
+		(margins 0.2 0.2 0.2 0.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.35 1.35)
+				(thickness 0.203)
+				(bold yes)
+				(color 218 36 44 1)
+			)
+			(justify left top)
+		)
+		(uuid "02d35345-125e-454f-b5d5-e2d6496def24")
+	)
+	(text_box "+3V3"
+		(exclude_from_sim no)
+		(at 20 66.86 0)
+		(size 22 7.62)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.9 1.9)
+				(thickness 0.285)
+				(bold yes)
+				(color 200 0 200 1)
+			)
+		)
+		(uuid "03b6e2dc-23cf-4297-bb65-4fb9e7a46977")
+	)
+	(text_box "U3 AP2112K-3.3, EN = VIN"
+		(exclude_from_sim no)
+		(at 42 66.86 0)
+		(size 44 7.62)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(thickness 0.232)
+				(bold yes)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "09248129-f4e1-4065-93a9-fb8fcf60a03c")
+	)
+	(text_box "≥ 5 ms"
+		(exclude_from_sim no)
+		(at 208 107.6 0)
+		(size 52 4)
+		(margins 0.3 0.3 0.3 0.3)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.4 1.4)
+				(thickness 0.21)
+				(bold yes)
+				(color 162 22 34 1)
+			)
+		)
+		(uuid "1668c283-93a5-4490-a2e4-8f817e472a4b")
+	)
+	(text_box "≥ 100 µs"
+		(exclude_from_sim no)
+		(at 198 107.6 0)
+		(size 22 4)
+		(margins 0.3 0.3 0.3 0.3)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.4 1.4)
+				(thickness 0.21)
+				(bold yes)
+				(color 162 22 34 1)
+			)
+		)
+		(uuid "20f8a622-2c61-4628-b1fe-0998e35625f8")
+	)
+	(text_box "VBUS"
+		(exclude_from_sim no)
+		(at 20 51.62 0)
+		(size 22 7.62)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.9 1.9)
+				(thickness 0.285)
+				(bold yes)
+				(color 252 134 0 1)
+			)
+		)
+		(uuid "212e509b-bc0e-41b5-a1af-e3a4196050c6")
+	)
+	(text_box "RF_NSS"
+		(exclude_from_sim no)
+		(at 20 89.72 0)
+		(size 22 7.62)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.9 1.9)
+				(thickness 0.285)
+				(bold yes)
+				(color 53 123 38 1)
+			)
+		)
+		(uuid "29484f9c-7ca5-48d5-b30e-c2c0d885aea6")
+	)
+	(text_box "NAME"
+		(exclude_from_sim no)
+		(at 20 44 0)
+		(size 22 7.62)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 252 1)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 2 2)
+				(thickness 0.3)
+				(bold yes)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "3e9b84bf-f88a-489b-9048-d5df33ad516c")
+	)
+	(text_box "PC4 → RFM96W broche 6"
+		(exclude_from_sim no)
+		(at 42 82.1 0)
+		(size 44 7.62)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(thickness 0.232)
+				(bold yes)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "3ed73a3d-abb1-4512-b3c0-de52eb75dff9")
+	)
+	(text_box "POR STM8, boot à 2 MHz (HSI / 8)"
+		(exclude_from_sim no)
+		(at 141 38.5 0)
+		(size 52 3.6)
+		(margins 0.2 0.2 0.2 0.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.3 1.3)
+				(color 0 120 200 1)
+			)
+			(justify left)
+		)
+		(uuid "464d157a-3b4a-4ad9-a85a-85794a60d507")
+	)
+	(text_box "RF_RESET"
+		(exclude_from_sim no)
+		(at 20 82.1 0)
+		(size 22 7.62)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.9 1.9)
+				(thickness 0.285)
+				(bold yes)
+				(color 90 40 160 1)
+			)
+		)
+		(uuid "477df3c8-ea4e-4f64-9096-8c3ed261dcab")
+	)
+	(text_box "SOURCE"
+		(exclude_from_sim no)
+		(at 42 44 0)
+		(size 44 7.62)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 252 1)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 2 2)
+				(thickness 0.3)
+				(bold yes)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "4f9b2937-541a-4e39-b01b-a58ae44dea7d")
+	)
+	(text_box "TxDone sur DIO0"
+		(exclude_from_sim no)
+		(at 298 154 0)
+		(size 27 4)
+		(margins 0.2 0.2 0.2 0.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.3 1.3)
+				(thickness 0.195)
+				(bold yes)
+				(color 53 123 38 1)
+			)
+			(justify left)
+		)
+		(uuid "528bb3d6-122d-443e-939a-d00f35ec8a2b")
+	)
+	(text_box "Sources : fiche SX1276/77/78/79 (Semtech) § reset, fiche RFM95/96/97/98(W) (HopeRF), fiche STM8S003F3 (ST), fiche AP2112 (Diodes Inc.)."
+		(exclude_from_sim no)
+		(at 20 168 0)
+		(size 180 6)
+		(margins 0.3 0.3 0.3 0.3)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.35 1.35)
+				(color 110 110 110 1)
+			)
+			(justify left top)
+		)
+		(uuid "5736acc5-d1e9-4d06-8079-ebf1640e7ca5")
+	)
+	(text_box "Sleep"
+		(exclude_from_sim no)
+		(at 378 174 0)
+		(size 18 4)
+		(margins 0.2 0.2 0.2 0.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.3 1.3)
+				(color 0 120 200 1)
+			)
+			(justify left)
+		)
+		(uuid "5ca7efbb-503a-4b32-952e-a975ccaa4504")
+	)
+	(text_box "RÈGLES DE SÉQUENCEMENT\n- Un seul rail 3,3 V : le STM8 et le RFM96W démarrent ensemble, aucun ordre matériel à respecter.\n- Le bouton RESET (SW1) ne remet à zéro que le STM8 : le firmware refait toujours le reset radio (étape 4) au démarrage.\n- Pas d'accès SPI avant la fin de l'étape 4 : la radio répondrait 0x00 ou 0xFF.\n- Repasser la radio en Sleep entre deux messages : 0,2 µA au lieu de 1,6 mA.\n- RegOpMode bit 7 (LoRa) ne s'écrit qu'en mode Sleep."
+		(exclude_from_sim no)
+		(at 212 186 0)
+		(size 196 30)
+		(margins 2 2 2 2)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type color)
+			(color 250 250 238 1)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.5 1.5)
+				(color 0 0 127 1)
+			)
+			(justify left top)
+		)
+		(uuid "60d70b67-9953-4aa1-8141-4f7dd49b44be")
+	)
+	(text_box "Hi-Z (entrée) pendant le POR radio"
+		(exclude_from_sim no)
+		(at 136 80.7 0)
+		(size 46 3.6)
+		(margins 0.2 0.2 0.2 0.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.25 1.25)
+				(color 90 40 160 1)
+			)
+			(justify left)
+		)
+		(uuid "62a2604c-9f03-4301-a99c-7bd71662b16f")
+	)
+	(text_box "2 - SÉQUENCE D'INITIALISATION DU FIRMWARE"
+		(exclude_from_sim no)
+		(at 20 120 0)
+		(size 180 6)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 0 0 127 1)
+			)
+			(justify left)
+		)
+		(uuid "68004c33-e3db-4473-82d7-86924f79bf89")
+	)
+	(text_box ">> FONCTIONNEMENT NORMAL >>"
+		(exclude_from_sim no)
+		(at 340 44.5 0)
+		(size 58 4.5)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.9 1.9)
+				(thickness 0.285)
+				(bold yes)
+				(color 53 123 38 1)
+			)
+			(justify left)
+		)
+		(uuid "69aa9c46-86c3-4da0-b6f0-bd4c677121b9")
+	)
+	(text_box "Standby\n1,6 mA\nFIFO"
+		(exclude_from_sim no)
+		(at 237 163 0)
+		(size 24 10)
+		(margins 0.2 0.2 0.2 0.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.3 1.3)
+				(color 0 120 200 1)
+			)
+			(justify left top)
+		)
+		(uuid "714f86ff-ead6-4230-8d26-f6b0a1198be4")
+	)
+	(text_box "Hi-Z / 0"
+		(exclude_from_sim no)
+		(at 86 82.1 0)
+		(size 26 7.62)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "8159ead2-0a98-4938-8bcd-98fcc1766841")
+	)
+	(text_box "PC5 / PC6 / PC7"
+		(exclude_from_sim no)
+		(at 42 97.34 0)
+		(size 44 7.62)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(thickness 0.232)
+				(bold yes)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "88f746e4-3329-4464-aab0-071f28a2b97a")
+	)
+	(text_box "1 au repos"
+		(exclude_from_sim no)
+		(at 86 89.72 0)
+		(size 26 7.62)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "89761f7d-1303-453d-be8a-d6d8263674f9")
+	)
+	(text_box "SPI"
+		(exclude_from_sim no)
+		(at 20 97.34 0)
+		(size 22 7.62)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.9 1.9)
+				(thickness 0.285)
+				(bold yes)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "8d0a118c-6369-4cb6-a72f-28b2dd0a58d8")
+	)
+	(text_box "1.  Horloge : CLK_CKDIVR (0x50C6) = 0x00 → 16 MHz. Au reset, le STM8 tourne à 2 MHz.\n2.  PC4 (RF_RESET) en entrée flottante : la radio fait son POR. Attendre ≥ 10 ms.\n3.  PA3 (RF_NSS) en sortie push-pull à 1. SPI maître, mode 0, bit de poids fort en premier.\n4.  Reset manuel : PC4 en sortie à 0 pendant ≥ 100 µs, puis de nouveau en entrée (Hi-Z). Attendre ≥ 5 ms.\n5.  Lire RegVersion (0x42) : 0x12 attendu. Sinon : 3,3 V, NSS, câblage SPI, soudures du RFM96W.\n6.  RegOpMode (0x01) : Sleep, puis bit 7 = LoRa (modifiable en Sleep seulement), puis Standby.\n7.  Fréquence 434 MHz : RegFrf (0x06 - 0x08) = 0x6C8000. Puissance : RegPaConfig (0x09), PA_BOOST.\n8.  DIO0 : RegDioMapping1 (0x40), PD3 en entrée avec interruption. La carte est prête."
+		(exclude_from_sim no)
+		(at 20 128 0)
+		(size 180 38)
+		(margins 2 2 2 2)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 252 1)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+			(justify left top)
+		)
+		(uuid "90480721-32bf-4f54-8f12-12ef4d36cc1a")
+	)
+	(text_box "3 - CYCLE D'UN MESSAGE  -  courant du RFM96W sur +3V3 (non à l'échelle)"
+		(exclude_from_sim no)
+		(at 212 120 0)
+		(size 196 6)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 0 0 127 1)
+			)
+			(justify left)
+		)
+		(uuid "9543776b-9bd3-4f6f-8d35-9ddf7a935693")
+	)
+	(text_box "J1 USB-C"
+		(exclude_from_sim no)
+		(at 42 51.62 0)
+		(size 44 7.62)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(thickness 0.232)
+				(bold yes)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "95608d4e-5d01-41dd-b87d-845093a10d2c")
+	)
+	(text_box "RegVersion"
+		(exclude_from_sim no)
+		(at 86 97.34 0)
+		(size 26 7.62)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "9bcbfe1a-952e-4b0f-b506-67b348a55e19")
+	)
+	(text_box "LEVEL"
+		(exclude_from_sim no)
+		(at 86 44 0)
+		(size 26 7.62)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 252 1)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 2 2)
+				(thickness 0.3)
+				(bold yes)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "a0c5ea83-c2c9-4d36-a360-f1f8bcfc0f67")
+	)
+	(text_box "I"
+		(exclude_from_sim no)
+		(at 212 139 0)
+		(size 4 4)
+		(margins 0.2 0.2 0.2 0.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.4 1.4)
+				(color 110 110 110 1)
+			)
+		)
+		(uuid "a5a380c0-5512-4dbc-9bf8-594e7f5fffb4")
+	)
+	(text_box "échelle de temps non linéaire"
+		(exclude_from_sim no)
+		(at 340 104 0)
+		(size 60 4)
+		(margins 0.2 0.2 0.2 0.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.35 1.35)
+				(color 110 110 110 1)
+			)
+			(justify left)
+		)
+		(uuid "a7ac17bd-f04d-4899-9607-f12ab76edbe8")
+	)
+	(text_box "1 - MISE SOUS TENSION  (branchement du câble USB-C)"
+		(exclude_from_sim no)
+		(at 20 35 0)
+		(size 98 6)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 0 0 127 1)
+			)
+			(justify left)
+		)
+		(uuid "a8c30cec-ff58-4991-94eb-1026c4605428")
+	)
+	(text_box "PA3 → RFM96W broche 5"
+		(exclude_from_sim no)
+		(at 42 89.72 0)
+		(size 44 7.62)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(thickness 0.232)
+				(bold yes)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "aa145d06-0c1c-4185-8a26-6c3f0ac48d5f")
+	)
+	(text_box "NRST"
+		(exclude_from_sim no)
+		(at 20 74.48 0)
+		(size 22 7.62)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.9 1.9)
+				(thickness 0.285)
+				(bold yes)
+				(color 0 120 200 1)
+			)
+		)
+		(uuid "abe457bc-dfea-4ad2-bee4-864b8062435e")
+	)
+	(text_box "t"
+		(exclude_from_sim no)
+		(at 402 178.5 0)
+		(size 4 4)
+		(margins 0.2 0.2 0.2 0.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.4 1.4)
+				(color 110 110 110 1)
+			)
+		)
+		(uuid "b6b3a855-6025-41b1-82c8-47cfd6555ce9")
+	)
+	(text_box "0 → 3,3 V"
+		(exclude_from_sim no)
+		(at 86 74.48 0)
+		(size 26 7.62)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "b9fa139a-33be-4cdc-a7b1-b441d74901ed")
+	)
+	(text_box "RX ≈ 11 mA\nRxDone sur DIO0"
+		(exclude_from_sim no)
+		(at 339 156 0)
+		(size 34 8)
+		(margins 0.2 0.2 0.2 0.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.3 1.3)
+				(color 0 120 200 1)
+			)
+			(justify left top)
+		)
+		(uuid "bceb174a-cd43-46c2-b6d6-44d4d8a799d6")
+	)
+	(text_box "≈ 4,3 - 4,9 V"
+		(exclude_from_sim no)
+		(at 86 59.24 0)
+		(size 26 7.62)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "bcecb074-b9fc-4ba5-9b62-f25d7b7bf747")
+	)
+	(text_box "≥ 10 ms après le POR radio"
+		(exclude_from_sim no)
+		(at 138 107.6 0)
+		(size 72 4)
+		(margins 0.3 0.3 0.3 0.3)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.4 1.4)
+				(thickness 0.21)
+				(bold yes)
+				(color 162 22 34 1)
+			)
+		)
+		(uuid "cd9904ed-c329-461b-b547-bc5ab3e122c5")
+	)
+	(text_box "4,75 - 5,25 V"
+		(exclude_from_sim no)
+		(at 86 51.62 0)
+		(size 26 7.62)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "d08673c5-e8db-4d26-896a-4411eab62ae1")
+	)
+	(text_box "STM8 : POR interne, SW1"
+		(exclude_from_sim no)
+		(at 42 74.48 0)
+		(size 44 7.62)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(thickness 0.232)
+				(bold yes)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "d0bf48ef-93d8-4cbc-921d-29f72136c730")
+	)
+	(text_box "3,3 V"
+		(exclude_from_sim no)
+		(at 86 66.86 0)
+		(size 26 7.62)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "d51c7535-eef6-4619-adb1-4f878fda7ee5")
+	)
+	(text_box "+5V"
+		(exclude_from_sim no)
+		(at 20 59.24 0)
+		(size 22 7.62)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.9 1.9)
+				(thickness 0.285)
+				(bold yes)
+				(color 252 134 0 1)
+			)
+		)
+		(uuid "de30fc33-67d3-4234-83d5-0f879cb62b00")
+	)
+	(text_box "0x42 → 0x12"
+		(exclude_from_sim no)
+		(at 259 99.04 0)
+		(size 14 4.2)
+		(margins 0.2 0.2 0.2 0.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.3 1.3)
+				(thickness 0.195)
+				(bold yes)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "e314e60b-4a06-4632-91e8-4acade80b6e5")
+	)
+	(text_box "t0 : câble branché"
+		(exclude_from_sim no)
+		(at 124 38.5 0)
+		(size 26 3.6)
+		(margins 0.2 0.2 0.2 0.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.3 1.3)
+				(color 110 110 110 1)
+			)
+			(justify left)
+		)
+		(uuid "e40a2836-67e2-4160-92f6-9b996ac53a67")
+	)
+	(text_box "Sleep\n0,2 µA"
+		(exclude_from_sim no)
+		(at 217 170 0)
+		(size 18 7)
+		(margins 0.2 0.2 0.2 0.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.3 1.3)
+				(color 0 120 200 1)
+			)
+			(justify left top)
+		)
+		(uuid "e4c7cdaf-bd9e-4e4e-a015-f4e01734d3ae")
+	)
+	(text_box "reset manuel radio"
+		(exclude_from_sim no)
+		(at 205 38.5 0)
+		(size 30 3.6)
+		(margins 0.2 0.2 0.2 0.2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.3 1.3)
+				(color 90 40 160 1)
+			)
+			(justify left)
+		)
+		(uuid "fcefc606-5a60-4271-adeb-fb2a27d1ebea")
+	)
+	(text_box "F1 + D1 (ou Q1)"
+		(exclude_from_sim no)
+		(at 42 59.24 0)
+		(size 44 7.62)
+		(margins 0.8 0.8 0.8 0.8)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.55 1.55)
+				(thickness 0.232)
+				(bold yes)
+				(color 0 0 127 1)
+			)
+		)
+		(uuid "fe6ff2d0-797f-4cd6-83bb-8864cb5797ab")
+	)
+	(text_box "[${#}] ${SHEETNAME}"
+		(exclude_from_sim no)
+		(at 80.01 19.05 0)
+		(size 200 13.3319)
+		(margins 2 2 2 2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 6 6)
+				(thickness 0.9)
+				(bold yes)
+				(color 162 22 34 1)
+			)
+		)
+		(uuid "ff905140-d1e3-4d73-a6db-c653cb996c22")
+	)
+	(polyline
+		(pts
+			(xy 204 107) (xy 214 107)
+		)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 162 22 34 1)
+		)
+		(uuid "1ff66dcd-e154-41eb-a52c-b5d2e364db36")
+	)
+	(polyline
+		(pts
+			(xy 214 42) (xy 214 104)
+		)
+		(stroke
+			(width 0.15)
+			(type dash)
+			(color 110 110 110 1)
+		)
+		(uuid "247b4763-b185-4e29-a495-c4e4aa5a5ccb")
+	)
+	(polyline
+		(pts
+			(xy 144 107) (xy 204 107)
+		)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 162 22 34 1)
+		)
+		(uuid "5eb4ccb3-c09f-417b-8e59-00ad9c57657b")
+	)
+	(polyline
+		(pts
+			(xy 204 42) (xy 204 104)
+		)
+		(stroke
+			(width 0.15)
+			(type dash)
+			(color 110 110 110 1)
+		)
+		(uuid "8c3424a5-fb43-4333-84bc-d2f7062a4508")
+	)
+	(polyline
+		(pts
+			(xy 214 107) (xy 254 107)
+		)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 162 22 34 1)
+		)
+		(uuid "8d48a291-653e-40c0-ae4f-a8ad53942982")
+	)
+	(polyline
+		(pts
+			(xy 214 85.9) (xy 400 85.9)
+		)
+		(stroke
+			(width 0.5)
+			(type dash)
+			(color 90 40 160 1)
+		)
+		(uuid "959c403e-1ebf-4166-9587-3703d1dc2a8f")
+	)
+	(polyline
+		(pts
+			(xy 122 101.14) (xy 259 101.14)
+		)
+		(stroke
+			(width 0.3)
+			(type solid)
+			(color 0 0 127 1)
+		)
+		(uuid "b7b31c3a-a7dd-4a35-bf0e-482d355a5ed9")
+	)
+	(polyline
+		(pts
+			(xy 140 42) (xy 140 104)
+		)
+		(stroke
+			(width 0.15)
+			(type dash)
+			(color 110 110 110 1)
+		)
+		(uuid "e5f4d536-8018-4025-af80-101c4c796894")
+	)
+	(polyline
+		(pts
+			(xy 254 42) (xy 254 104)
+		)
+		(stroke
+			(width 0.15)
+			(type dash)
+			(color 110 110 110 1)
+		)
+		(uuid "ea50d55d-fc60-4520-a19b-6cfb55753896")
+	)
+	(polyline
+		(pts
+			(xy 128 42) (xy 128 104)
+		)
+		(stroke
+			(width 0.15)
+			(type dash)
+			(color 110 110 110 1)
+		)
+		(uuid "f4e38e70-d32f-45b2-bda8-965aaba2984d")
+	)
+	(polyline
+		(pts
+			(xy 273 101.14) (xy 400 101.14)
+		)
+		(stroke
+			(width 0.3)
+			(type solid)
+			(color 0 0 127 1)
+		)
+		(uuid "fc8d1195-c0f8-4852-82f3-ecfa0de08772")
+	)
+)

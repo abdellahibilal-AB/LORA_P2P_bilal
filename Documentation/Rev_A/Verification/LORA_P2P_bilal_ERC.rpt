@@ -1,0 +1,51 @@
+ERC report (2026-12-20T17:11:23, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+
+***** Sheet /ARCHITECTURE/
+
+***** Sheet /SCHEMA_PRINCIPAL/
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(62.23 mm, 49.53 mm): Symbol #PWR01 Pin 1 [Power input, Ligne]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(283.21 mm, 200.66 mm): Symbol #PWR018 Pin 1 [Power input, Ligne]
+
+***** Sheet /HISTORIQUE/
+
+***** Sheet /SCHEMA_PRINCIPAL/CONTROLLEUR/
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(110.49 mm, 114.30 mm): Symbol #PWR026 Pin 1 [Power input, Ligne]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(119.38 mm, 46.99 mm): Symbol #PWR028 Pin 1 [Power input, Ligne]
+
+***** Sheet /SCHEMA_PRINCIPAL/STM/
+[pin_not_connected]: Pin not connected
+    ; error
+    @(143.51 mm, 59.69 mm): Symbol U3 Pin 5 [PA1, Bidirectionnel, Ligne]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(143.51 mm, 62.23 mm): Symbol U3 Pin 6 [PA2, Bidirectionnel, Ligne]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(173.99 mm, 72.39 mm): Symbol U3 Pin 19 [PD2, Bidirectionnel, Ligne]
+
+***** Sheet /SCHEMA_PRINCIPAL/RFM96/
+
+***** Sheet /SCHEMA_PRINCIPAL/POWER SEQUENCING/
+
+***** Sheet /SCHEMA_PRINCIPAL/BILAN ENERGIE/
+
+ ** ERC messages: 8  Errors 8  Warnings 0
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

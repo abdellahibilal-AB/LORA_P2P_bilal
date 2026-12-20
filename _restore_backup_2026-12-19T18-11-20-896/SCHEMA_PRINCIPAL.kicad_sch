@@ -1,0 +1,7314 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "5b4a163b-d52d-4f74-a57c-99bf1c6b36bd")
+	(paper "A3")
+	(title_block
+		(title "Page de garde")
+		(date "${RELEASE_DATE}")
+		(rev "${REVISION}")
+		(company "${COMPANY}")
+		(comment 1 "${PROJECT_NAME}")
+		(comment 2 "${VARIANT}")
+	)
+	(lib_symbols
+		(symbol "CHOTA_IHM:I2C_XH_01x04"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "I2C"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "CHOTA_IHM:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Extension I2C, XH 2,5 mm 4 broches : 1 = 3,3 V, 2 = SDA, 3 = SCL, 4 = GND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Référence_InspireTech" "REF455"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer_Part_Number" "B4B-XH-A(LF)(SN)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Prix_TTC" "0.462"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "I2C_XH_01x04_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "CHOTA_IHM:SW_Push_SKRK"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 1.27 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SKRKAEE020"
+				(at 0 -1.524 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "CHOTA_IHM:SW_Push_SPST_NO_Alps_SKRK"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Bouton poussoir CMS Alps SKRK (comme ZAKARIA)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Référence_InspireTech" "REF291"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer_Part_Number" "SKRKAEE020"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Prix_TTC" "0.924"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch normally-open pushbutton push-button"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_Push_SKRK_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "CHOTA_IHM:UART_01x03"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "UART"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "CHOTA_IHM:PinHeader_1x03_P2.54mm_Vertical"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Console UART 3,3 V : 1 = TX, 2 = RX, 3 = GND. Barrette mâle 2,54 mm hors stock"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Référence_InspireTech" "NC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer_Part_Number" "NC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Prix_TTC" "NC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "UART_01x03_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "CHOTA_MCU:STM8S003F3P6"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 1.27 25.4 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "STM8S003F3P6"
+				(at 1.27 22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "CHOTA_MCU:TSSOP-20_4.4x6.5mm_P0.65mm"
+				(at 1.27 27.94 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm8s003f3.pdf"
+				(at -1.27 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "STM8S003F3, 16 MHz, Flash 8 Ko, RAM 1 Ko, EEPROM 128 o, 2,95-5,5 V, TSSOP-20 (stock InspireTech)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Référence_InspireTech" "REF245"
+				(at -1.27 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer_Part_Number" "STM8S003F3P6TR"
+				(at -1.27 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Prix_TTC" "1.891"
+				(at -1.27 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "STM8S Mainstream Value line 8-bit, 16MHz, 1k RAM, 128 EEPROM"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TSSOP*4.4x6.5mm*P0.65mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "STM8S003F3P6_0_1"
+				(rectangle
+					(start -11.43 21.59)
+					(end 11.43 -21.59)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "STM8S003F3P6_1_1"
+				(pin bidirectional line
+					(at 15.24 0 180)
+					(length 3.81)
+					(name "PD4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -2.54 180)
+					(length 3.81)
+					(name "PD5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -5.08 180)
+					(length 3.81)
+					(name "PD6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -15.24 -15.24 0)
+					(length 3.81)
+					(name "NRST"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 17.78 0)
+					(length 3.81)
+					(name "PA1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 15.24 0)
+					(length 3.81)
+					(name "PA2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -25.4 90)
+					(length 3.81)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 -17.78 0)
+					(length 3.81)
+					(name "VCAP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 25.4 270)
+					(length 3.81)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 12.7 0)
+					(length 3.81)
+					(name "PA3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 5.08 0)
+					(length 3.81)
+					(name "PB5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 7.62 0)
+					(length 3.81)
+					(name "PB4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 0 0)
+					(length 3.81)
+					(name "PC3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 -2.54 0)
+					(length 3.81)
+					(name "PC4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 -5.08 0)
+					(length 3.81)
+					(name "PC5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 -7.62 0)
+					(length 3.81)
+					(name "PC6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 -10.16 0)
+					(length 3.81)
+					(name "PC7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 7.62 180)
+					(length 3.81)
+					(name "PD1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 5.08 180)
+					(length 3.81)
+					(name "PD2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 2.54 180)
+					(length 3.81)
+					(name "PD3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "CHOTA_MCU:SWIM_01x04"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SWIM"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "CHOTA_MCU:PinHeader_1x04_P2.54mm_Vertical"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Connecteur SWIM ST-Link V2 : 1 = 3,3 V, 2 = SWIM, 3 = GND, 4 = NRST. Barrette mâle 2,54 mm hors stock"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Référence_InspireTech" "NC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer_Part_Number" "NC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Prix_TTC" "NC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SWIM_01x04_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "CHOTA_PASSIFS:C_100nF_0805"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "100nF"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "CHOTA_PASSIFS:C_0805_2012Metric"
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "100 nF 0805 X7R 50 V : découplage VDD, radio"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Référence_InspireTech" "REF449"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer_Part_Number" "FCC0805B104K500DT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Prix_TTC" "0.840"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_100nF_0805_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_100nF_0805_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "CHOTA_PASSIFS:C_1uF_0805"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "1uF"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "CHOTA_PASSIFS:C_0805_2012Metric"
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "1 µF 0805 X7R : VCAP du STM8, entrée et sortie du LDO"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Référence_InspireTech" "REF336"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer_Part_Number" "CL21B105KBFNNNE"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Prix_TTC" "0.840"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_1uF_0805_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1uF_0805_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "CHOTA_PASSIFS:R_10k_0603"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "10k"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "CHOTA_PASSIFS:R_0603_1608Metric"
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "10 kΩ 0603 : tirage optionnel (NSS, bouton)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Référence_InspireTech" "REF085"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer_Part_Number" "RC0603FR-0710KL"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Prix_TTC" "0.840"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_10k_0603_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_10k_0603_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:FerriteBead"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "FB"
+				(at -3.81 0.635 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "FerriteBead"
+				(at 3.81 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Ferrite bead"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "L ferrite bead inductor filter"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "FerriteBead_0_1"
+				(polyline
+					(pts
+						(xy -2.7686 0.4064) (xy -1.7018 2.2606) (xy 2.7686 -0.3048) (xy 1.6764 -2.159) (xy -2.7686 0.4064)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 1.2954)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 -1.2192)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "FerriteBead_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+3.3V"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+3.3V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+3.3V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3.3V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+3V3"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+3V3"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+3V3\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+3V3_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3V3_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(rectangle
+		(start 309.88 151.4)
+		(end 406.4 176.8)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "09aa7273-4fe1-44bc-ae26-0e8ceb75429e")
+	)
+	(rectangle
+		(start 309.88 151.4)
+		(end 406.4 156.48)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type color)
+			(color 230 233 250 1)
+		)
+		(uuid "16c68441-332a-452f-8395-a7d289bebf7f")
+	)
+	(rectangle
+		(start 15.24 142.24)
+		(end 111.76 207.01)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 20 40 90 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "2758b4cf-466f-4ba7-a819-225283ae615c")
+	)
+	(rectangle
+		(start 309.88 64.98)
+		(end 406.4 70.06)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type color)
+			(color 230 233 250 1)
+		)
+		(uuid "61c08e79-fbbb-4782-acc3-ff21673df068")
+	)
+	(rectangle
+		(start 309.88 113.27)
+		(end 406.4 138.67)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "cf72f67c-6df4-4fe0-9ba5-807dcf2d5398")
+	)
+	(rectangle
+		(start 309.88 64.98)
+		(end 406.4 100.54)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e1bcfe37-81db-4d47-9634-e4b5a74bcf69")
+	)
+	(rectangle
+		(start 309.88 113.27)
+		(end 406.4 118.35)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type color)
+			(color 230 233 250 1)
+		)
+		(uuid "ffd03646-514a-4203-a040-3fb5a8799415")
+	)
+	(text "Default"
+		(exclude_from_sim no)
+		(at 310.88 159.02 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "05a8372c-c6da-4f04-99ce-8e86fc9cbde5")
+	)
+	(text "I max"
+		(exclude_from_sim no)
+		(at 366.76 115.81 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "08475b90-a07d-4b13-9a3e-93f200cbd276")
+	)
+	(text "DESIGN NOTES (copier / coller)"
+		(exclude_from_sim no)
+		(at 15.24 244.63 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+				(color 53 60 207 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "08adc403-c06e-4d39-bce1-ce8e4f852709")
+	)
+	(text "Voltage"
+		(exclude_from_sim no)
+		(at 348.98 115.81 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "0ab4ac43-26a7-4706-8a41-77f6839adab1")
+	)
+	(text "POINTS DE TEST"
+		(exclude_from_sim no)
+		(at 17.78 146.05 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2 2)
+				(bold yes)
+				(color 20 40 90 1)
+			)
+			(justify left)
+		)
+		(uuid "0c7004ae-3a68-45d1-a665-951f38a7c8ba")
+	)
+	(text "all others"
+		(exclude_from_sim no)
+		(at 385.81 159.02 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "0eb5629b-b046-4bd7-8936-3dc1df4e47bf")
+	)
+	(text "Délai long / critique"
+		(exclude_from_sim no)
+		(at 310.88 92.92 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "11312dd6-4fa4-4e54-acbe-175a486667a0")
+	)
+	(text "Source : base Notion « Electronic Components », JJ.MM.AAAA. Détail par composant : BOM du jobset."
+		(exclude_from_sim no)
+		(at 309.88 103.3 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.2 1.2)
+				(color 110 110 110 1)
+			)
+			(justify left)
+		)
+		(uuid "15434ee7-7e3f-425f-a2bf-e9857fb8b335")
+	)
+	(text "Metadata: File → Schematic Setup → Project → Text Variables"
+		(exclude_from_sim no)
+		(at 309.88 47.45 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 90 90 90 1)
+			)
+			(justify left)
+		)
+		(uuid "1787617c-1693-46f3-be62-657406f006dd")
+	)
+	(text "Power"
+		(exclude_from_sim no)
+		(at 310.88 164.1 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "182da8c6-47aa-4905-9467-d312d0c4bbd3")
+	)
+	(text "Input"
+		(exclude_from_sim no)
+		(at 379.46 120.89 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "18520533-916d-401e-ae7f-15068810b540")
+	)
+	(text "0.25 mm"
+		(exclude_from_sim no)
+		(at 328.66 159.02 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "18bc9359-d1f0-4198-8ba5-f0d1b445f221")
+	)
+	(text "Composants montés"
+		(exclude_from_sim no)
+		(at 310.88 72.6 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "1b6aac39-2e08-4ceb-aa82-21f1131d6734")
+	)
+	(text "- composants, - articles (- %)"
+		(exclude_from_sim no)
+		(at 346.44 77.68 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "1b9f854b-0225-4937-9432-baf48f330820")
+	)
+	(text "- (hors DNP), - articles"
+		(exclude_from_sim no)
+		(at 346.44 72.6 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "219434ff-c152-4db9-973c-5a2a2646adbe")
+	)
+	(text "POWER RAILS"
+		(exclude_from_sim no)
+		(at 309.88 111.27 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+				(color 53 60 207 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "23c8a85c-dd61-4fdd-bf45-b579dce2f0d1")
+	)
+	(text "*GND*"
+		(exclude_from_sim no)
+		(at 385.81 169.18 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "24e1964b-a473-4292-bf09-b1901cebb436")
+	)
+	(text "0.20 mm"
+		(exclude_from_sim no)
+		(at 343.9 159.02 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "2537cc7d-d649-49c6-8169-423c73af7171")
+	)
+	(text "+VIN"
+		(exclude_from_sim no)
+		(at 310.88 120.89 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "27aeb560-3cd5-49a2-8df1-509d1ad0299b")
+	)
+	(text "Valeur"
+		(exclude_from_sim no)
+		(at 346.44 67.52 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(thickness 0.28)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "2fa70e1a-78d0-4ad1-8d32-404565a8cfb8")
+	)
+	(text "0 V"
+		(exclude_from_sim no)
+		(at 348.98 136.13 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "3020574b-6673-4d6b-b984-db68c46182b6")
+	)
+	(text "0.70 / 0.30 mm"
+		(exclude_from_sim no)
+		(at 360.41 159.02 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "3550b024-73e8-4987-9b05-029c62993857")
+	)
+	(text "Rails : TP1 à TPn   ·   Démarrage / reset   ·   Bus de communication"
+		(exclude_from_sim no)
+		(at 17.78 153.04 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.2 1.2)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "357dc060-e8f6-427f-8c97-c2312f712bfa")
+	)
+	(text "-"
+		(exclude_from_sim no)
+		(at 346.44 92.92 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "41f08fa6-25c6-46fb-9214-c8e1ce35374a")
+	)
+	(text "Hors stock, à acheter"
+		(exclude_from_sim no)
+		(at 310.88 87.84 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "46ae0782-3ec7-416c-a8c0-59fc94e19f5a")
+	)
+	(text "0.20 mm"
+		(exclude_from_sim no)
+		(at 343.9 169.18 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "48f5eb5c-ccb1-40ac-8188-0a8fc0e4a82e")
+	)
+	(text "0.50 mm"
+		(exclude_from_sim no)
+		(at 328.66 164.1 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "4a956998-7131-46a1-8073-df57926b84ce")
+	)
+	(text "0.60 / 0.20 mm"
+		(exclude_from_sim no)
+		(at 360.41 174.26 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "4f2419a2-808a-4c69-a2ff-7ab605822f15")
+	)
+	(text "CHECKED - No mistakes expected. Contact the engineer if you find any."
+		(exclude_from_sim no)
+		(at 309.88 35.65 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(bold yes)
+				(color 140 140 140 1)
+			)
+			(justify left)
+		)
+		(uuid "5142ba21-5e62-4317-a61c-646d8421e338")
+	)
+	(text "-"
+		(exclude_from_sim no)
+		(at 323.58 136.13 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "6725bce1-f342-4884-a14e-4654f686c014")
+	)
+	(text "+3V3"
+		(exclude_from_sim no)
+		(at 310.88 125.97 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "684bd390-154f-4f98-9371-5a54f7a500f4")
+	)
+	(text "U? (LDO/DC-DC)"
+		(exclude_from_sim no)
+		(at 323.58 125.97 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "69150c51-62a6-4abb-9a50-b70de62f638d")
+	)
+	(text "PRELIMINARY - Close to final schematic."
+		(exclude_from_sim no)
+		(at 309.88 32.35 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(bold yes)
+				(color 140 140 140 1)
+			)
+			(justify left)
+		)
+		(uuid "6e54b089-04a3-493a-8710-c04800bef753")
+	)
+	(text "BOM - STOCK INSPIRETECH"
+		(exclude_from_sim no)
+		(at 309.88 62.98 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+				(color 53 60 207 1)
+			)
+			(justify left)
+		)
+		(uuid "6e5c2394-d6d0-4e2d-8168-8c8675d13f5f")
+	)
+	(text "Track"
+		(exclude_from_sim no)
+		(at 328.66 153.94 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "7775dd6d-7381-4654-9e9b-4e1923baa00f")
+	)
+	(text "GND"
+		(exclude_from_sim no)
+		(at 310.88 169.18 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "7821ad9e-0f08-4750-a86b-4d4b5f87d2bd")
+	)
+	(text "0.40 mm"
+		(exclude_from_sim no)
+		(at 328.66 169.18 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "7959ed2f-c1fa-454f-949b-99895a4b6475")
+	)
+	(text "?? mA"
+		(exclude_from_sim no)
+		(at 366.76 125.97 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "7a025c80-df42-4d96-8f08-0855610c7985")
+	)
+	(text "InspireTech"
+		(exclude_from_sim no)
+		(at 385.81 174.26 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "87b24d99-567a-4496-a273-9d55624f6286")
+	)
+	(text "Connector J?"
+		(exclude_from_sim no)
+		(at 323.58 120.89 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "8dc696ba-b06b-4a6d-bb9e-d81426a50f01")
+	)
+	(text "Reference"
+		(exclude_from_sim no)
+		(at 379.46 136.13 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "902b33dc-7e5f-4691-9cad-8a9cb83cff72")
+	)
+	(text "Indicateur"
+		(exclude_from_sim no)
+		(at 310.88 67.52 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(thickness 0.28)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "92c3db0d-de56-47c8-8731-0189696898bb")
+	)
+	(text "+??V"
+		(exclude_from_sim no)
+		(at 310.88 131.05 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "93b0504c-913a-447d-b59b-5447437b4440")
+	)
+	(text "-"
+		(exclude_from_sim no)
+		(at 346.44 98 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "94e655ad-f050-4645-93b6-83fcfd7cb536")
+	)
+	(text "Not fitted components (DNP) are marked as"
+		(exclude_from_sim no)
+		(at 309.88 43.45 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "9734ac33-4440-4016-b290-d04c743c22dc")
+	)
+	(text "3.3 V ±5%"
+		(exclude_from_sim no)
+		(at 348.98 125.97 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "a015b08f-3773-48f3-96a4-e093f5c741d3")
+	)
+	(text "Rail"
+		(exclude_from_sim no)
+		(at 310.88 115.81 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "a43a9f88-ef08-4b22-a674-a7bbdd3281e8")
+	)
+	(text "Net class"
+		(exclude_from_sim no)
+		(at 310.88 153.94 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "a7dc4eac-08ab-4c11-864c-b5b8b9ee97d0")
+	)
+	(text "DRAFT - Very early stage of schematic, ignore details."
+		(exclude_from_sim no)
+		(at 309.88 29.05 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(bold yes)
+				(color 140 140 140 1)
+			)
+			(justify left)
+		)
+		(uuid "ab4e29cf-ac93-4449-b873-03428ac96a61")
+	)
+	(text "PCB FABRICATION - INSPIRETECH"
+		(exclude_from_sim no)
+		(at 309.88 195.03 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+				(color 53 60 207 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "af4ac7df-591c-4eab-aea4-86c5df4f8444")
+	)
+	(text "${VARIANT} ${RELEASE_DATE}"
+		(exclude_from_sim no)
+		(at 309.88 23.55 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.5 3.5)
+				(thickness 0.6)
+				(bold yes)
+				(color 200 200 200 1)
+			)
+			(justify left)
+		)
+		(uuid "b1ed060f-2268-4828-9b0b-66062cb5b3cd")
+	)
+	(text "NET CLASSES (PCB)"
+		(exclude_from_sim no)
+		(at 309.88 149.4 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+				(color 53 60 207 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "b2507768-9289-4bc1-88ba-86f2cdcb038e")
+	)
+	(text "Stock limité"
+		(exclude_from_sim no)
+		(at 310.88 98 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "b3572e17-74cd-471a-886a-43abb0f66e49")
+	)
+	(text "-"
+		(exclude_from_sim no)
+		(at 346.44 87.84 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "b4a185e0-40ed-451b-9b14-afc8069d8bfb")
+	)
+	(text "Fab min."
+		(exclude_from_sim no)
+		(at 310.88 174.26 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "bd6a9dcf-5c9f-40cb-b260-01a329e46967")
+	)
+	(text "Via Ø / drill"
+		(exclude_from_sim no)
+		(at 360.41 153.94 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "bfcf270d-80e6-43e5-9617-29cdf7511d47")
+	)
+	(text "Issus du stock"
+		(exclude_from_sim no)
+		(at 310.88 77.68 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "c5320939-68d8-4ea3-b9fd-23457d688630")
+	)
+	(text "?? A"
+		(exclude_from_sim no)
+		(at 366.76 120.89 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "c581c346-336f-4457-a58f-7c6957a1e900")
+	)
+	(text "Coût stock TTC / carte"
+		(exclude_from_sim no)
+		(at 310.88 82.76 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "c6b756f0-ab8c-446e-aec7-b9d69406593c")
+	)
+	(text "Clearance"
+		(exclude_from_sim no)
+		(at 343.9 153.94 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "c7597d4e-7878-4492-8202-7b2f959aeceb")
+	)
+	(text "Source"
+		(exclude_from_sim no)
+		(at 323.58 115.81 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "c930cc15-12dd-4922-ad18-8585a1a5c4d7")
+	)
+	(text "0.80 / 0.40 mm"
+		(exclude_from_sim no)
+		(at 360.41 169.18 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "ca168486-0a88-4daa-b83d-828616332472")
+	)
+	(text "RELEASED - A board with this schematic has been sent to production."
+		(exclude_from_sim no)
+		(at 309.88 38.95 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(bold yes)
+				(color 140 140 140 1)
+			)
+			(justify left)
+		)
+		(uuid "cafb563f-d053-4a8a-9388-f753d9e6f410")
+	)
+	(text "Pastilles CMS (ex. TestPoint_Pad_D1.0mm), face à préciser - sonde à ressort / pointe de touche"
+		(exclude_from_sim no)
+		(at 17.78 150.11 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.2 1.2)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "cfda9997-f0ec-4e18-bb0f-3bfa814706b6")
+	)
+	(text "+*"
+		(exclude_from_sim no)
+		(at 385.81 164.1 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "d115fdb8-d173-4fb2-a0c4-542883186222")
+	)
+	(text "Nets"
+		(exclude_from_sim no)
+		(at 385.81 153.94 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "d30cd707-2cd1-4036-8678-3baf6df58016")
+	)
+	(text "NOTES"
+		(exclude_from_sim no)
+		(at 309.88 19.05 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+				(color 53 60 207 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "d5501569-2215-4b98-b4d4-0a2201ad0874")
+	)
+	(text "- TND (achat HT x 1,19)"
+		(exclude_from_sim no)
+		(at 346.44 82.76 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "daa66275-7e8d-45f4-a758-da1de26e8dbc")
+	)
+	(text "0.25 mm"
+		(exclude_from_sim no)
+		(at 343.9 164.1 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "dd117c96-b310-4d85-9d79-a3fc209df6de")
+	)
+	(text "?? - ?? V"
+		(exclude_from_sim no)
+		(at 348.98 120.89 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "deafe71a-1ab6-4028-b772-c41887e7be11")
+	)
+	(text "GND"
+		(exclude_from_sim no)
+		(at 310.88 136.13 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "e7ef2b3f-b937-493b-827a-a9d78b9e2b2a")
+	)
+	(text "Add a comment here"
+		(exclude_from_sim no)
+		(at 309.88 50 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "e8c6afe6-f85b-4ca1-9243-dba446c42875")
+	)
+	(text "0.20 mm"
+		(exclude_from_sim no)
+		(at 328.66 174.26 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "f58c3aaf-ca87-4252-9085-fa382c6f2a87")
+	)
+	(text "Notes"
+		(exclude_from_sim no)
+		(at 379.46 115.81 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "faab7f37-3387-4a94-acef-746bef50c2ad")
+	)
+	(text "0.80 / 0.40 mm"
+		(exclude_from_sim no)
+		(at 360.41 164.1 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "fe052f5f-2858-401d-8096-75a961856041")
+	)
+	(text "0.20 mm"
+		(exclude_from_sim no)
+		(at 343.9 174.26 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "fe37e42e-538e-4eb8-921e-d90c1dc339e9")
+	)
+	(text "-"
+		(exclude_from_sim no)
+		(at 366.76 136.13 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "ff9cef8e-66b9-4ef6-9b12-cabdbb328c1d")
+	)
+	(text_box "LAYOUT NOTE:\nAntenne, découplage au plus près des broches, plans de masse, contraintes du boîtier."
+		(exclude_from_sim no)
+		(at 179.832 247.65 0)
+		(size 38.608 36)
+		(margins 2.1 2.1 2.1 2.1)
+		(stroke
+			(width 1.5)
+			(type solid)
+			(color 0 0 255 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+				(color 0 0 255 1)
+			)
+			(justify left top)
+		)
+		(uuid "00d9cc61-bcea-47d7-8bff-be87bded6ed1")
+	)
+	(text_box "[${#}] ${TITLE}"
+		(exclude_from_sim no)
+		(at 80.01 19.05 0)
+		(size 200 12.7)
+		(margins 2 2 2 2)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 6 6)
+				(thickness 0.9)
+				(bold yes)
+				(color 162 22 34 1)
+			)
+		)
+		(uuid "08a9b8f9-42e2-4f84-a474-de05bcf44a3e")
+	)
+	(text_box "DEBUG NOTE:\nConnecteur de programmation, BOOT / RESET, points de mesure utiles au debug."
+		(exclude_from_sim no)
+		(at 56.388 247.65 0)
+		(size 38.608 36)
+		(margins 1.85 1.85 1.85 1.85)
+		(stroke
+			(width 1)
+			(type solid)
+			(color 255 165 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.5 1.5)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "23defd12-8c9a-4745-a818-1c3a5fe1d608")
+	)
+	(text_box "ATTENTION:\nContraintes de sécurité ou d'usage : tension max., pile non rechargeable, ESD, polarité..."
+		(exclude_from_sim no)
+		(at 97.536 247.65 0)
+		(size 38.608 36)
+		(margins 1.85 1.85 1.85 1.85)
+		(stroke
+			(width 1)
+			(type solid)
+			(color 250 236 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.5 1.5)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "2697467d-0762-4e6b-8dc8-47246fb6e128")
+	)
+	(text_box "Power nets (+3V3, +5V, +VIN...) and *GND* nets are assigned automatically. Edit in Schematic Setup → Project → Net Classes."
+		(exclude_from_sim no)
+		(at 309.88 177.8 0)
+		(size 96.52 10.16)
+		(margins 1.0499 1.0499 1.0499 1.0499)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
+				(color 90 90 90 1)
+			)
+			(justify left top)
+		)
+		(uuid "ca79cdaa-3cbf-40e6-bb44-fe12a994e524")
+	)
+	(text_box "DESIGN NOTE - ARCHITECTURE:\nContrôleur, radio, alimentation : résumer ici les choix structurants de la carte."
+		(exclude_from_sim no)
+		(at 15.24 247.65 0)
+		(size 38.608 36)
+		(margins 1.85 1.85 1.85 1.85)
+		(stroke
+			(width 1)
+			(type solid)
+			(color 200 200 200 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.5 1.5)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "db117441-03c9-4e79-bdf4-90961b40eb4b")
+	)
+	(text_box "DESIGN NOTE - ALIMENTATION:\nRails, régulateurs, séquencement, courant max. par rail."
+		(exclude_from_sim no)
+		(at 138.684 247.65 0)
+		(size 38.608 36)
+		(margins 2.1 2.1 2.1 2.1)
+		(stroke
+			(width 1.5)
+			(type solid)
+			(color 255 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+				(color 255 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "ef19c219-4322-4534-8d4e-039a40006547")
+	)
+	(text_box "Layers ........................ 1 or 2 (double-sided)\nMaterial / thickness ...... FR4 epoxy / 1.6 mm\nCopper ......................... 35/35 µm (default) or 18/18 µm\nSurface finish ............... Immersion Tin\nSolder mask ................. Glossy green\nSilkscreen .................... White (coming soon)\nMin. track / spacing ...... 0.20 / 0.20 mm\nMin. hole / annular ring .. 0.20 / 0.20 mm (via ≥ 0.60 mm)\nMin. hole-to-hole .......... 0.50 mm\nMax. board size ............ 350 x 250 mm\nFiles ............................ Gerber, KiCad, Altium\nSource: inspiretech.tn/pcb-manufacturing"
+		(exclude_from_sim no)
+		(at 309.88 197.03 0)
+		(size 96.52 34.11)
+		(margins 1.375 1.375 1.375 1.375)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 0 0 255 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.5 1.5)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "f30b86b5-56b8-4507-a533-970268ac18dd")
+	)
+	(junction
+		(at 407.67 232.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "04339838-c9e2-4685-9c68-40c69f0bbc88")
+	)
+	(polyline
+		(pts
+			(xy 309.88 128.51) (xy 406.4 128.51)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "03b16d1f-a971-4627-bd75-fd430bf7ece7")
+	)
+	(polyline
+		(pts
+			(xy 309.88 75.14) (xy 406.4 75.14)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "084620de-00a1-415d-a386-fc986cc1a55a")
+	)
+	(polyline
+		(pts
+			(xy 309.88 156.48) (xy 406.4 156.48)
+		)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "0c1f01a1-2896-4a03-a70e-93c840f26030")
+	)
+	(polyline
+		(pts
+			(xy 359.41 151.4) (xy 359.41 176.8)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "0d4317b6-0853-4f44-8311-983430431693")
+	)
+	(wire
+		(pts
+			(xy 468.63 215.9) (xy 468.63 232.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12c54a04-e4e0-41e1-a181-abe10b2efafa")
+	)
+	(polyline
+		(pts
+			(xy 342.9 151.4) (xy 342.9 176.8)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "1b3c7319-8754-4121-a931-e7f9bf64e320")
+	)
+	(polyline
+		(pts
+			(xy 309.88 85.3) (xy 406.4 85.3)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "2234d858-aae4-4c1c-8205-cc0fc4e64ea0")
+	)
+	(wire
+		(pts
+			(xy 483.87 190.5) (xy 496.57 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "293d88b8-670a-4f98-98c3-83cf40809f62")
+	)
+	(wire
+		(pts
+			(xy 447.04 227.33) (xy 447.04 232.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b351ec0-e333-4eb6-afe3-a123e4781c87")
+	)
+	(wire
+		(pts
+			(xy 448.31 205.74) (xy 453.39 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "368647c5-8d76-4aac-8a9e-a225a2aee229")
+	)
+	(polyline
+		(pts
+			(xy 384.81 151.4) (xy 384.81 176.8)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "39ec9fc7-d8d1-4e05-b9e0-ce5c0f969b47")
+	)
+	(wire
+		(pts
+			(xy 410.21 152.4) (xy 419.1 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a0c2b6d-bf51-4a35-a39b-e2b66edfe3cd")
+	)
+	(wire
+		(pts
+			(xy 450.85 198.12) (xy 453.39 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3dbd7e15-623e-49bd-9aa5-3f60a22864ca")
+	)
+	(polyline
+		(pts
+			(xy 322.58 113.27) (xy 322.58 138.67)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "48f6acd8-c53f-49e5-b6a4-fbf51ddd3c38")
+	)
+	(polyline
+		(pts
+			(xy 309.88 123.43) (xy 406.4 123.43)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "490a95f3-4d07-4b31-a76b-a3f4eaf526f5")
+	)
+	(wire
+		(pts
+			(xy 450.85 190.5) (xy 453.39 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "495582ab-a71d-4370-ae5f-208a3d7d451e")
+	)
+	(wire
+		(pts
+			(xy 447.04 208.28) (xy 447.04 219.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b57ef98-26f3-4fe6-8817-a014e5e3914d")
+	)
+	(wire
+		(pts
+			(xy 483.87 193.04) (xy 496.57 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b5f2e8b-0b32-4657-87b1-30816b5b09e8")
+	)
+	(wire
+		(pts
+			(xy 450.85 185.42) (xy 453.39 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4bd6ccc1-6576-414a-8a18-000f075a862e")
+	)
+	(polyline
+		(pts
+			(xy 309.88 166.64) (xy 406.4 166.64)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "4f41539f-2f3d-42e2-89b5-c88e708c9b6b")
+	)
+	(wire
+		(pts
+			(xy 450.85 177.8) (xy 453.39 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50d438c6-3805-4f37-9e28-adb28b188fb8")
+	)
+	(wire
+		(pts
+			(xy 396.24 152.4) (xy 402.59 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "570dbfdf-7727-4875-9c6f-2f6c452df491")
+	)
+	(wire
+		(pts
+			(xy 407.67 232.41) (xy 407.67 236.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57596d8f-b878-41fa-b9e5-a4e4724c05ad")
+	)
+	(wire
+		(pts
+			(xy 374.65 232.41) (xy 374.65 237.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5889d28d-a54a-4666-9fee-e20f86a8de0f")
+	)
+	(wire
+		(pts
+			(xy 407.67 232.41) (xy 416.56 232.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59cc9252-9202-4341-a503-87f02d18fc43")
+	)
+	(polyline
+		(pts
+			(xy 378.46 113.27) (xy 378.46 138.67)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "61c34f98-5feb-450c-8183-b2e4d0d1a6b9")
+	)
+	(wire
+		(pts
+			(xy 468.63 161.29) (xy 468.63 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "640a3d54-84cd-48e4-b6d7-e805f76baa69")
+	)
+	(polyline
+		(pts
+			(xy 358.14 41.91) (xy 355.6 45.11)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 255 0 0 1)
+		)
+		(uuid "693a0f5f-4453-46df-abda-ee1f369efc09")
+	)
+	(wire
+		(pts
+			(xy 374.65 232.41) (xy 384.81 232.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "694b2f80-dc7c-4295-b877-c786566ae9f5")
+	)
+	(wire
+		(pts
+			(xy 450.85 200.66) (xy 453.39 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e505140-7ab1-4d6e-8d17-f03cadd01be0")
+	)
+	(polyline
+		(pts
+			(xy 309.88 171.72) (xy 406.4 171.72)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "7030a1c5-f96a-4922-9991-4788274d4fdd")
+	)
+	(wire
+		(pts
+			(xy 407.67 243.84) (xy 407.67 252.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73d1da70-063e-45c4-aff6-a73eae967430")
+	)
+	(wire
+		(pts
+			(xy 530.86 171.45) (xy 535.94 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "747314c8-a88d-49d8-a99a-41ef6cbdfc28")
+	)
+	(polyline
+		(pts
+			(xy 365.76 113.27) (xy 365.76 138.67)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "7c11168b-5c20-4a8f-a8a5-e5bc21420bc4")
+	)
+	(polyline
+		(pts
+			(xy 355.6 41.91) (xy 358.14 45.11)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 255 0 0 1)
+		)
+		(uuid "7d607106-81a8-41bc-b176-8bb06f24e441")
+	)
+	(polyline
+		(pts
+			(xy 309.88 90.38) (xy 406.4 90.38)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "7d7bb488-ce10-4f68-ae51-e12d83d94e4c")
+	)
+	(wire
+		(pts
+			(xy 521.97 209.55) (xy 535.94 209.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85360ea8-e0f4-49d8-afde-14bb473bf9e1")
+	)
+	(polyline
+		(pts
+			(xy 327.66 151.4) (xy 327.66 176.8)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "85800de7-04d8-4498-94a3-c968eaf7aa59")
+	)
+	(polyline
+		(pts
+			(xy 345.44 64.98) (xy 345.44 100.54)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "89929f55-ba23-44f6-ba6b-bc181145eab3")
+	)
+	(polyline
+		(pts
+			(xy 304.8 12.7) (xy 304.8 240.03)
+		)
+		(stroke
+			(width 0.3)
+			(type dash)
+			(color 160 160 160 1)
+		)
+		(uuid "8cb8c1a9-9d8c-4fe4-a649-3734f0f5c172")
+	)
+	(wire
+		(pts
+			(xy 450.85 193.04) (xy 453.39 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e596788-37e8-4885-aeda-fc3f8e571caa")
+	)
+	(wire
+		(pts
+			(xy 483.87 187.96) (xy 496.57 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ed992d1-38de-4c34-8bf0-028d233a165e")
+	)
+	(polyline
+		(pts
+			(xy 309.88 133.59) (xy 406.4 133.59)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "93a233aa-b60b-4f7c-8dd1-d72c642b2ee5")
+	)
+	(wire
+		(pts
+			(xy 483.87 182.88) (xy 496.57 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95c5fd68-1e59-46d0-8d73-adfacf4486ae")
+	)
+	(polyline
+		(pts
+			(xy 347.98 113.27) (xy 347.98 138.67)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "9ca01fe8-3fb6-4828-84de-67afa3cfde9d")
+	)
+	(wire
+		(pts
+			(xy 529.59 176.53) (xy 535.94 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9caec329-48e6-423b-9b4b-d75e7416202d")
+	)
+	(polyline
+		(pts
+			(xy 309.88 70.06) (xy 406.4 70.06)
+		)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "9ff586bf-7079-472f-971c-f1d486df80d1")
+	)
+	(polyline
+		(pts
+			(xy 12.7 240.03) (xy 407.67 240.03)
+		)
+		(stroke
+			(width 0.3)
+			(type dash)
+			(color 160 160 160 1)
+		)
+		(uuid "a9c1990a-aa31-4256-bf58-e6f192944064")
+	)
+	(wire
+		(pts
+			(xy 407.67 213.36) (xy 407.67 219.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9f23a02-d6c6-447c-80af-3788dbda37aa")
+	)
+	(wire
+		(pts
+			(xy 377.19 182.88) (xy 377.19 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "adb53fb3-a794-4441-8f21-17689a93ab63")
+	)
+	(wire
+		(pts
+			(xy 530.86 187.96) (xy 535.94 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0d25f33-8d1c-4180-9a2c-3e5da322c081")
+	)
+	(wire
+		(pts
+			(xy 530.86 190.5) (xy 535.94 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1ccbd93-dc8f-4ae1-84d8-29d502331731")
+	)
+	(wire
+		(pts
+			(xy 483.87 195.58) (xy 496.57 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3506509-274c-460d-9d45-8208be11766d")
+	)
+	(wire
+		(pts
+			(xy 407.67 227.33) (xy 407.67 232.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b40c6c8b-8a69-402a-b671-e603c41ebf3c")
+	)
+	(polyline
+		(pts
+			(xy 309.88 161.56) (xy 406.4 161.56)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "b6bc8b16-27fe-4507-91d9-98fb4ac56f40")
+	)
+	(wire
+		(pts
+			(xy 529.59 173.99) (xy 535.94 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc991cfe-de58-46cf-a838-02212e298348")
+	)
+	(polyline
+		(pts
+			(xy 309.88 80.22) (xy 406.4 80.22)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "be4d029d-c8b1-44c6-abc9-c5e3bda3f814")
+	)
+	(wire
+		(pts
+			(xy 530.86 207.01) (xy 535.94 207.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca3eedf2-b759-4398-9380-178115542d24")
+	)
+	(wire
+		(pts
+			(xy 450.85 195.58) (xy 453.39 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d05f268b-3745-49c1-a208-18d888482906")
+	)
+	(wire
+		(pts
+			(xy 377.19 198.12) (xy 377.19 207.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5ae02b7-490d-4571-8a94-bf569bb2d222")
+	)
+	(wire
+		(pts
+			(xy 450.85 182.88) (xy 453.39 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6554f66-40e3-4f60-9330-e8a4eb25b0ca")
+	)
+	(wire
+		(pts
+			(xy 394.97 232.41) (xy 407.67 232.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d98638c5-1a1c-499b-badd-b07152f845d8")
+	)
+	(wire
+		(pts
+			(xy 521.97 204.47) (xy 535.94 204.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e18b7a90-543d-4f96-9ce6-7b1be582673c")
+	)
+	(wire
+		(pts
+			(xy 447.04 208.28) (xy 453.39 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3939eed-5e54-4749-9c97-1d966f170535")
+	)
+	(polyline
+		(pts
+			(xy 309.88 95.46) (xy 406.4 95.46)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "e4153eb6-cfc8-4aa2-871a-61e29c6b4e7d")
+	)
+	(polyline
+		(pts
+			(xy 309.88 118.35) (xy 406.4 118.35)
+		)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "ea7389e8-4bc0-4be2-8a88-3866effc5ce6")
+	)
+	(wire
+		(pts
+			(xy 530.86 179.07) (xy 535.94 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed34456a-49ec-4452-8cc4-bcabc871dd3b")
+	)
+	(wire
+		(pts
+			(xy 530.86 201.93) (xy 535.94 201.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0158fe6-7fcd-4cc2-a1cd-6805198452e6")
+	)
+	(wire
+		(pts
+			(xy 530.86 193.04) (xy 535.94 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7cca940-f9dd-442e-b02f-9286fc8d373f")
+	)
+	(hierarchical_label "I2C_SCL"
+		(shape input)
+		(at 529.59 176.53 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "005a6be1-d5a8-4c93-9538-c722a15d9ce2")
+	)
+	(hierarchical_label "RF_RESET"
+		(shape output)
+		(at 450.85 193.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "20898d8b-8125-4b06-a8e3-57e38d94f7a8")
+	)
+	(hierarchical_label "I2C_SDA"
+		(shape input)
+		(at 529.59 173.99 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "26c8bc54-4855-480b-bee2-30398590f5ea")
+	)
+	(hierarchical_label "SPI_MOSI"
+		(shape output)
+		(at 450.85 198.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3a22889d-44d3-4326-a22a-2784b2c1ee27")
+	)
+	(hierarchical_label "SPI_MISO"
+		(shape input)
+		(at 450.85 200.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "41105598-797a-4528-ad2e-695f9f650e4f")
+	)
+	(hierarchical_label "NRST"
+		(shape output)
+		(at 416.56 232.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "439a08c6-e4eb-4cbf-9e1d-06830dc6a982")
+	)
+	(hierarchical_label "NRST"
+		(shape input)
+		(at 448.31 205.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4b885084-2029-4f6f-b809-ffcd04cc1a26")
+	)
+	(hierarchical_label "SWIM"
+		(shape input)
+		(at 496.57 182.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6c422c20-7335-467e-81bb-97961e1133ea")
+	)
+	(hierarchical_label "UART1_RX"
+		(shape output)
+		(at 496.57 195.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "75df1d20-9bb0-4f18-bd20-15a89f79b595")
+	)
+	(hierarchical_label "I2C_SCL"
+		(shape input)
+		(at 450.85 182.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "76a907bb-bf22-47f1-9c30-e9f9b948cb9c")
+	)
+	(hierarchical_label "SPI_SCK"
+		(shape output)
+		(at 450.85 195.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7bed1417-b210-4d8f-a8cf-ab4ae7c525ac")
+	)
+	(hierarchical_label "I2C_SDA"
+		(shape input)
+		(at 450.85 185.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7d2c3524-bda6-4dfd-9822-1737f6c098f7")
+	)
+	(hierarchical_label "LED_USER"
+		(shape output)
+		(at 496.57 190.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7ddf75ec-2916-4fcf-85b3-0453a132a94d")
+	)
+	(hierarchical_label "RF_NSS"
+		(shape output)
+		(at 450.85 177.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "966e8195-5895-4af6-bd73-cd1db43efff8")
+	)
+	(hierarchical_label "SWIM"
+		(shape input)
+		(at 521.97 204.47 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "aefd3386-c669-4b09-951e-dcfaefba562a")
+	)
+	(hierarchical_label "UART1_TX"
+		(shape input)
+		(at 530.86 187.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b0960ce0-3cdf-4fbb-94c8-4bf3dff65c7a")
+	)
+	(hierarchical_label "NRST"
+		(shape input)
+		(at 521.97 209.55 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b5fe5476-d2b1-444b-a7e6-c84f5ed111fb")
+	)
+	(hierarchical_label "UART1_RX"
+		(shape output)
+		(at 530.86 190.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c14bea1d-38e7-482f-a262-a292111c629d")
+	)
+	(hierarchical_label "RF_DIO0"
+		(shape input)
+		(at 496.57 187.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d8dd30f2-f14e-40dd-9833-86221f479ee6")
+	)
+	(hierarchical_label "BIN_USER"
+		(shape input)
+		(at 450.85 190.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d95af86b-78e7-46cd-b6f7-65cb5ad305a4")
+	)
+	(hierarchical_label "UART1_TX"
+		(shape input)
+		(at 496.57 193.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "db7e8e83-acb6-4e03-8b6b-e6e491bbb21e")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 468.63 232.41 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "01811c35-c14c-4a2d-987d-e0cc9b79b7af")
+		(property "Reference" "#PWR038"
+			(at 468.63 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 468.63 237.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 468.63 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 468.63 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 468.63 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c6c25a66-4b36-41ad-9324-acb451795c4d")
+		)
+		(instances
+			(project "LORA_P2P_bilal"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba"
+					(reference "#PWR038")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CHOTA_IHM:I2C_XH_01x04")
+		(at 541.02 173.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "03092c9e-faf9-4b99-8c8e-9150af4df40d")
+		(property "Reference" "J?"
+			(at 543.56 173.9899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "I2C"
+			(at 543.56 176.5299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "CHOTA_IHM:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical"
+			(at 541.02 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 541.02 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Extension I2C, XH 2,5 mm 4 broches : 1 = 3,3 V, 2 = SDA, 3 = SCL, 4 = GND"
+			(at 541.02 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Référence_InspireTech" "REF455"
+			(at 541.02 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "B4B-XH-A(LF)(SN)"
+			(at 541.02 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Prix_TTC" "0.462"
+			(at 541.02 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "61833a2a-6a2d-4854-821d-2ae5a34e567b")
+		)
+		(pin "2"
+			(uuid "ec4da73a-7a18-4033-9af8-e0b82b098bc2")
+		)
+		(pin "4"
+			(uuid "84aead9e-0c5b-4526-82d5-54428df78de1")
+		)
+		(pin "3"
+			(uuid "5a36372f-7017-4b32-a9dc-a9176c139cc6")
+		)
+		(instances
+			(project "LORA_P2P_bilal"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba"
+					(reference "J?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 447.04 232.41 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "06912471-6ac6-4b5f-900d-430e1389d587")
+		(property "Reference" "#PWR036"
+			(at 447.04 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 447.04 237.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 447.04 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 447.04 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 447.04 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "740d586d-1b7c-4370-8ad7-394e58c5419a")
+		)
+		(instances
+			(project "LORA_P2P_bilal"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba"
+					(reference "#PWR036")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 468.63 161.29 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "17cd29b7-9d6f-4395-a379-61b4013b10ac")
+		(property "Reference" "#PWR037"
+			(at 468.63 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 468.63 156.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 468.63 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 468.63 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 468.63 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a26774db-b209-4bfd-9333-898d7da13aaa")
+		)
+		(instances
+			(project "LORA_P2P_bilal"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba"
+					(reference "#PWR037")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 377.19 182.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1d44cd54-3864-4f52-9a78-a37a25db3bd3")
+		(property "Reference" "#PWR030"
+			(at 377.19 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 377.19 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 377.19 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 377.19 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 377.19 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7314dab2-a63e-4248-a053-4727c2c1e648")
+		)
+		(instances
+			(project "LORA_P2P_bilal"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba"
+					(reference "#PWR030")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CHOTA_IHM:UART_01x03")
+		(at 541.02 190.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2b5036cb-6dbc-4551-b4fb-42cf71551f18")
+		(property "Reference" "J?"
+			(at 543.56 189.2299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "UART"
+			(at 543.56 191.7699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "CHOTA_IHM:PinHeader_1x03_P2.54mm_Vertical"
+			(at 541.02 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 541.02 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Console UART 3,3 V : 1 = TX, 2 = RX, 3 = GND. Barrette mâle 2,54 mm hors stock"
+			(at 541.02 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Référence_InspireTech" "NC"
+			(at 541.02 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "NC"
+			(at 541.02 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Prix_TTC" "NC"
+			(at 541.02 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "64b03845-74e2-4338-bdb5-4b4c97104533")
+		)
+		(pin "3"
+			(uuid "ca972bfd-54be-4041-8e28-6d397ef4cc74")
+		)
+		(pin "1"
+			(uuid "6290761a-61ea-47ef-9be5-aa70b1c98736")
+		)
+		(instances
+			(project "LORA_P2P_bilal"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba"
+					(reference "J?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 530.86 179.07 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3683aa23-8a28-4b3d-8925-7fc1a9913480")
+		(property "Reference" "#PWR040"
+			(at 524.51 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 527.05 179.0699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 530.86 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 530.86 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 530.86 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "25157e1f-f0ad-49d4-b021-1b780bc73df7")
+		)
+		(instances
+			(project "LORA_P2P_bilal"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba"
+					(reference "#PWR040")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 530.86 201.93 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3d7f0c4b-a4ac-4d1e-8df7-917ff7242f3f")
+		(property "Reference" "#PWR042"
+			(at 534.67 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 527.05 201.9299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 530.86 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 530.86 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 530.86 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "89840679-61a2-4ecd-84df-41bc86a654f9")
+		)
+		(instances
+			(project "LORA_P2P_bilal"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba"
+					(reference "#PWR042")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 530.86 193.04 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "40d8289a-c8b5-4fb0-9030-2c9e260db981")
+		(property "Reference" "#PWR041"
+			(at 524.51 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 527.05 193.0399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 530.86 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 530.86 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 530.86 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "116b97c7-e471-42c3-8baf-f2d7969715df")
+		)
+		(instances
+			(project "LORA_P2P_bilal"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba"
+					(reference "#PWR041")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CHOTA_PASSIFS:R_10k_0603")
+		(at 407.67 223.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4551d8c0-d252-48b5-958a-99fa6db124e4")
+		(property "Reference" "R?"
+			(at 410.21 222.2499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 410.21 224.7899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "CHOTA_PASSIFS:R_0603_1608Metric"
+			(at 405.892 223.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 407.67 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10 kΩ 0603 : tirage optionnel (NSS, bouton)"
+			(at 407.67 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Référence_InspireTech" "REF085"
+			(at 407.67 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RC0603FR-0710KL"
+			(at 407.67 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Prix_TTC" "0.840"
+			(at 407.67 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "15c08c76-4e36-4730-b456-7237b37bf96d")
+		)
+		(pin "1"
+			(uuid "c8b5317e-3766-4b0e-9ed3-af2bc3f47b41")
+		)
+		(instances
+			(project "LORA_P2P_bilal"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba"
+					(reference "R?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 419.1 152.4 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "46956db8-f0be-4f2e-b67f-2843730a30b1")
+		(property "Reference" "#PWR035"
+			(at 415.29 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 422.91 152.3999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 419.1 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 419.1 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 419.1 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4325a6f8-fe46-4c17-bc7b-e9c28aae8a87")
+		)
+		(instances
+			(project "LORA_P2P_bilal"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba"
+					(reference "#PWR035")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 377.19 207.01 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6156aa5b-e4fe-45db-80fb-f711b21d1338")
+		(property "Reference" "#PWR031"
+			(at 377.19 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 377.19 212.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 377.19 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 377.19 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 377.19 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "653759b3-c8b0-4b2e-a81d-612380096fcb")
+		)
+		(instances
+			(project "LORA_P2P_bilal"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba"
+					(reference "#PWR031")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 374.65 237.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6c446042-da36-47cd-836a-a1be14800151")
+		(property "Reference" "#PWR029"
+			(at 374.65 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 374.65 242.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 374.65 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 374.65 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 374.65 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bc74834f-8422-4b29-88a8-333835a125d1")
+		)
+		(instances
+			(project "LORA_P2P_bilal"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba"
+					(reference "#PWR029")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CHOTA_MCU:SWIM_01x04")
+		(at 541.02 204.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6dcd6f82-9344-4f82-bf9a-7e71c9d17acd")
+		(property "Reference" "J?"
+			(at 543.56 204.4699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SWIM"
+			(at 543.56 207.0099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "CHOTA_MCU:PinHeader_1x04_P2.54mm_Vertical"
+			(at 541.02 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 541.02 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Connecteur SWIM ST-Link V2 : 1 = 3,3 V, 2 = SWIM, 3 = GND, 4 = NRST. Barrette mâle 2,54 mm hors stock"
+			(at 541.02 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Référence_InspireTech" "NC"
+			(at 541.02 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "NC"
+			(at 541.02 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Prix_TTC" "NC"
+			(at 541.02 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "88db319a-b30a-44e1-99fd-f700d5973f18")
+		)
+		(pin "4"
+			(uuid "1dc9a3f7-6bf1-442a-8f97-42af9224beac")
+		)
+		(pin "2"
+			(uuid "26ec8c43-b2f7-4dce-9de7-b9640f95191b")
+		)
+		(pin "3"
+			(uuid "749906f3-873a-4f29-a767-d5c7f1761237")
+		)
+		(instances
+			(project "LORA_P2P_bilal"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba"
+					(reference "J?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 530.86 171.45 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9734915b-9fde-482d-8b44-cd6d14edcc8f")
+		(property "Reference" "#PWR039"
+			(at 534.67 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 527.05 171.4499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 530.86 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 530.86 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 530.86 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c1e5e74c-0ac1-4994-afe2-f709c0ba2ed8")
+		)
+		(instances
+			(project "LORA_P2P_bilal"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba"
+					(reference "#PWR039")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CHOTA_IHM:SW_Push_SKRK")
+		(at 389.89 232.41 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9be8c4e3-3fec-4d2b-a43a-a3aa2de8cd39")
+		(property "Reference" "SW?"
+			(at 389.89 224.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SKRKAEE020"
+			(at 389.89 227.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CHOTA_IHM:SW_Push_SPST_NO_Alps_SKRK"
+			(at 389.89 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 389.89 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bouton poussoir CMS Alps SKRK (comme ZAKARIA)"
+			(at 389.89 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Référence_InspireTech" "REF291"
+			(at 389.89 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "SKRKAEE020"
+			(at 389.89 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Prix_TTC" "0.924"
+			(at 389.89 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "84e49c8b-b34a-4195-b312-454daebc63a5")
+		)
+		(pin "1"
+			(uuid "0ca9844a-564a-47c9-9a21-9f23447e1597")
+		)
+		(instances
+			(project "LORA_P2P_bilal"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba"
+					(reference "SW?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 407.67 252.73 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ac03a17d-d5f6-4d3b-9f99-a282fe08077e")
+		(property "Reference" "#PWR034"
+			(at 407.67 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 407.67 257.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 407.67 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 407.67 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 407.67 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c95b6b75-a0d2-4a7e-a838-daa0a86139cd")
+		)
+		(instances
+			(project "LORA_P2P_bilal"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba"
+					(reference "#PWR034")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 407.67 213.36 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cdffa0a5-53a2-445c-a3e0-ab16ca841d49")
+		(property "Reference" "#PWR033"
+			(at 407.67 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 407.67 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 407.67 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 407.67 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 407.67 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5e258992-ac94-4814-8749-ba45a1ae9672")
+		)
+		(instances
+			(project "LORA_P2P_bilal"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba"
+					(reference "#PWR033")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CHOTA_MCU:STM8S003F3P6")
+		(at 468.63 190.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ce1b4ab8-6cc8-47db-ae57-145aa6526a4d")
+		(property "Reference" "U?"
+			(at 470.7733 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "STM8S003F3P6"
+			(at 470.7733 166.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "CHOTA_MCU:TSSOP-20_4.4x6.5mm_P0.65mm"
+			(at 469.9 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm8s003f3.pdf"
+			(at 467.36 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "STM8S003F3, 16 MHz, Flash 8 Ko, RAM 1 Ko, EEPROM 128 o, 2,95-5,5 V, TSSOP-20 (stock InspireTech)"
+			(at 468.63 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Référence_InspireTech" "REF245"
+			(at 467.36 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "STM8S003F3P6TR"
+			(at 467.36 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Prix_TTC" "1.891"
+			(at 467.36 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "18"
+			(uuid "6e15be21-d81b-47d7-93cd-d6ac2d43d700")
+		)
+		(pin "17"
+			(uuid "462d7bc5-a454-4e7b-abf1-55b1024a7f28")
+		)
+		(pin "20"
+			(uuid "e3630dfb-2d9f-4310-9eea-d2f2b347a7de")
+		)
+		(pin "19"
+			(uuid "0dee68cb-16be-4eca-a601-11662774512d")
+		)
+		(pin "13"
+			(uuid "0ac19d78-01b4-4836-971e-1d0d7bbe8ca7")
+		)
+		(pin "11"
+			(uuid "ec89ea0b-cdab-441e-86d9-564bde323528")
+		)
+		(pin "16"
+			(uuid "e7c64e3e-2b5b-459b-9e35-0297e8540116")
+		)
+		(pin "14"
+			(uuid "3ac9ee98-3dba-4008-9d57-528ebf602bd6")
+		)
+		(pin "15"
+			(uuid "cb255d81-e826-4216-8c92-8d236b54156f")
+		)
+		(pin "12"
+			(uuid "64814b96-08f9-4ab9-841a-d8dcfe552557")
+		)
+		(pin "5"
+			(uuid "645553bc-b2f9-4c5f-a9e3-2aef8b719573")
+		)
+		(pin "3"
+			(uuid "24aa7a03-03de-4bbc-912f-03397a1cd7ce")
+		)
+		(pin "4"
+			(uuid "4a67969a-165c-4ab8-af49-d68f26a0a34f")
+		)
+		(pin "6"
+			(uuid "27040035-3fa3-4bcb-b325-67a19e79c48c")
+		)
+		(pin "1"
+			(uuid "a97f28f1-4e11-4dff-9b77-3aed7b9979b9")
+		)
+		(pin "2"
+			(uuid "56a6b5ad-4f01-446b-aa1d-847e2fd8f48b")
+		)
+		(pin "10"
+			(uuid "aaa7235a-b08c-47bf-b035-39c994c94846")
+		)
+		(pin "7"
+			(uuid "77e55e20-ac58-4f20-bc5d-d0bda538250f")
+		)
+		(pin "8"
+			(uuid "878c0d6f-8787-4152-a20c-0bb19aec1c90")
+		)
+		(pin "9"
+			(uuid "7e76faa9-1e37-4073-8a42-ccd6a3a47e57")
+		)
+		(instances
+			(project "LORA_P2P_bilal"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba"
+					(reference "U?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 396.24 152.4 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d9df0301-a7b8-4dd3-91f6-dd315f10dffd")
+		(property "Reference" "#PWR032"
+			(at 400.05 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 392.43 152.3999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 396.24 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 396.24 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 396.24 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ce51bffb-3cb1-4e4b-8d72-9e20f3c13072")
+		)
+		(instances
+			(project "LORA_P2P_bilal"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba"
+					(reference "#PWR032")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CHOTA_PASSIFS:C_100nF_0805")
+		(at 407.67 240.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e2e017eb-b36b-4931-8fc0-46f7c79279fe")
+		(property "Reference" "C?"
+			(at 411.48 238.7599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 411.48 241.2999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "CHOTA_PASSIFS:C_0805_2012Metric"
+			(at 408.6352 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 407.67 240.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100 nF 0805 X7R 50 V : découplage VDD, radio"
+			(at 407.67 240.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Référence_InspireTech" "REF449"
+			(at 407.67 240.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "FCC0805B104K500DT"
+			(at 407.67 240.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Prix_TTC" "0.840"
+			(at 407.67 240.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a5c1bccf-079c-4994-8f91-6b7d37d78226")
+		)
+		(pin "2"
+			(uuid "eaf5d997-3459-4b0c-8481-0390905a1f50")
+		)
+		(instances
+			(project "LORA_P2P_bilal"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba"
+					(reference "C?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:FerriteBead")
+		(at 406.4 152.4 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e9e9aebc-b9f7-4c25-8bbf-da2254aa135c")
+		(property "Reference" "FB?"
+			(at 406.3492 144.78 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "FerriteBead"
+			(at 406.3492 147.32 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 406.4 154.178 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 406.4 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Ferrite bead"
+			(at 406.4 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "31d9c642-98c0-4cde-a5f6-35471a1a20f9")
+		)
+		(pin "1"
+			(uuid "05f1879c-08d2-40ab-b646-336b5b8cdd00")
+		)
+		(instances
+			(project "LORA_P2P_bilal"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba"
+					(reference "FB?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CHOTA_PASSIFS:C_100nF_0805")
+		(at 377.19 194.31 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ea720d31-76f5-4c87-9dbf-fa7c9ecb54bc")
+		(property "Reference" "C?"
+			(at 381 193.0399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 381 195.5799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "CHOTA_PASSIFS:C_0805_2012Metric"
+			(at 378.1552 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 377.19 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100 nF 0805 X7R 50 V : découplage VDD, radio"
+			(at 377.19 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Référence_InspireTech" "REF449"
+			(at 377.19 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "FCC0805B104K500DT"
+			(at 377.19 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Prix_TTC" "0.840"
+			(at 377.19 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3e87fa74-c025-40f8-bef3-e77ff38d915b")
+		)
+		(pin "2"
+			(uuid "a530f47a-b05c-4e26-95ce-55d7e41dbef5")
+		)
+		(instances
+			(project "LORA_P2P_bilal"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba"
+					(reference "C?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CHOTA_PASSIFS:C_1uF_0805")
+		(at 447.04 223.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f8d0f4a4-736e-41c4-b9c8-7afc055f44f4")
+		(property "Reference" "C?"
+			(at 450.85 222.2499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 450.85 224.7899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "CHOTA_PASSIFS:C_0805_2012Metric"
+			(at 448.0052 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 447.04 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1 µF 0805 X7R : VCAP du STM8, entrée et sortie du LDO"
+			(at 447.04 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Référence_InspireTech" "REF336"
+			(at 447.04 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL21B105KBFNNNE"
+			(at 447.04 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Prix_TTC" "0.840"
+			(at 447.04 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3c761972-33b9-4007-a64b-8816a4c2de00")
+		)
+		(pin "2"
+			(uuid "6d99c0c7-9b4c-480d-acd2-bad49f53ecbd")
+		)
+		(instances
+			(project "LORA_P2P_bilal"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba"
+					(reference "C?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 530.86 207.01 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ff299ca9-827a-47f1-8063-0d0967a341dd")
+		(property "Reference" "#PWR043"
+			(at 524.51 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 527.05 207.0099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 530.86 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 530.86 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 530.86 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8df4b59c-f59a-4872-9a79-fb8ec11e9d95")
+		)
+		(instances
+			(project "LORA_P2P_bilal"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba"
+					(reference "#PWR043")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 127 40.64)
+		(size 86.36 140.97)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 255 199 86 1)
+		)
+		(fill
+			(color 255 196 59 1)
+		)
+		(uuid "0de23302-a266-4477-b624-ce801b72b43c")
+		(property "Sheetname" "CONTROLLEUR"
+			(at 127 39.9284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "STM8S003F3P6.kicad_sch"
+			(at 127 182.1946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "Ctrl_EN" input
+			(at 127 95.25 180)
+			(uuid "56c1299d-cef1-494d-a232-a1eb4385fc3b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "LORA_P2P_bilal"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 41.91 43.18)
+		(size 71.12 92.71)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 154 255 104 1)
+		)
+		(fill
+			(color 127 255 136 1)
+		)
+		(uuid "66e3cc61-3d8c-46d0-b0a3-4eea120d0349")
+		(property "Sheetname" "STM"
+			(at 41.91 42.4684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "untitled.kicad_sch"
+			(at 41.91 136.4746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "LORA_P2P_bilal"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 220.98 44.45)
+		(size 76.2 99.06)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 255 48 50 1)
+		)
+		(fill
+			(color 255 48 54 1)
+		)
+		(uuid "6d686e1c-b347-4b17-b527-245d4e9c10bc")
+		(property "Sheetname" "RFM96"
+			(at 220.98 43.7384 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "untitled.kicad_sch"
+			(at 220.98 144.0946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "LORA_P2P_bilal"
+				(path "/0650c7a8-acba-429c-9f8e-eec0baf0bc1c/0f752161-ef4f-49bd-a14d-7d2280d81aba"
+					(page "7")
+				)
+			)
+		)
+	)
+)
